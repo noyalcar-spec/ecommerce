@@ -1,0 +1,4273 @@
+customer_state,customer_city,orders,revenue
+SP,sao paulo,15045,1859556.8299997668
+RJ,rio de janeiro,6601,955573.9700000342
+MG,belo horizonte,2697,346039.0400000005
+DF,brasilia,2071,295814.71999999793
+PR,curitiba,1489,205999.3299999974
+SP,campinas,1406,184657.86999999735
+RS,porto alegre,1342,182319.5499999979
+BA,salvador,1188,173273.04999999853
+SP,guarulhos,1144,139008.1899999993
+RJ,niteroi,825,115890.25999999962
+SP,sao bernardo do campo,911,102514.2299999997
+SP,santos,700,98349.40000000002
+GO,goiania,660,96547.84999999985
+CE,fortaleza,618,93269.67000000011
+SP,santo andre,777,89380.82999999977
+PE,recife,593,85186.32999999989
+SC,florianopolis,556,84043.85000000012
+SP,osasco,724,80820.33999999988
+SP,jundiai,549,80398.04000000001
+PA,belem,428,78002.7500000001
+SP,sao jose dos campos,667,75425.31000000004
+SP,sorocaba,609,74638.18000000001
+SP,ribeirao preto,499,64672.270000000164
+MG,juiz de fora,423,64456.78000000012
+RJ,nova iguacu,423,58217.83000000007
+MS,campo grande,312,56513.680000000146
+ES,vitoria,373,52038.600000000166
+PB,joao pessoa,245,51502.15000000006
+RJ,sao goncalo,385,50833.27000000012
+SP,mogi das cruzes,374,50295.680000000095
+MA,sao luis,335,50141.820000000116
+SP,barueri,419,49995.71000000012
+SP,piracicaba,356,49173.470000000154
+PI,teresina,271,49028.57000000002
+MG,contagem,415,48561.04000000018
+MG,uberlandia,367,47560.57000000013
+ES,vila velha,326,46895.83000000009
+SP,sao jose do rio preto,329,46669.73000000011
+PR,londrina,298,45867.97000000007
+AL,maceio,236,43592.59000000006
+SP,maua,317,43360.960000000094
+SP,bauru,263,38903.69000000008
+SP,praia grande,296,38303.170000000144
+MT,cuiaba,243,38178.84000000011
+PR,maringa,260,37299.200000000106
+SP,indaiatuba,274,36862.60000000011
+RS,caxias do sul,220,36033.19000000009
+RN,natal,203,35751.380000000056
+ES,serra,278,35184.07000000016
+MG,divinopolis,132,34932.97000000007
+SP,taboao da serra,284,34740.69000000011
+SE,aracaju,213,34485.94000000007
+SC,joinville,257,34399.990000000085
+SP,marilia,194,33664.13000000009
+RJ,volta redonda,227,33329.10000000011
+RJ,duque de caxias,250,32769.230000000105
+RJ,campos dos goytacazes,232,32413.58000000004
+RJ,petropolis,234,32247.68000000006
+SP,sao caetano do sul,272,32159.800000000094
+SP,carapicuiba,316,31769.850000000115
+RS,santa maria,193,31644.820000000072
+RJ,macae,228,30525.43000000009
+SP,cotia,242,29713.740000000078
+SP,sao carlos,231,29511.110000000084
+SP,taubate,260,28887.10000000006
+SP,guaruja,217,28878.390000000072
+SP,diadema,276,28839.98000000011
+MG,betim,196,27863.710000000046
+RJ,nova friburgo,142,27345.10000000003
+MG,uberaba,186,27338.650000000063
+BA,feira de santana,181,26694.200000000073
+RS,canoas,205,26470.140000000065
+MG,montes claros,207,25967.150000000034
+SP,presidente prudente,157,25517.33000000004
+SP,suzano,230,24549.90000000004
+SP,americana,216,24462.180000000062
+SC,blumenau,181,24240.080000000045
+PR,cascavel,146,23275.820000000032
+SP,santana de parnaiba,178,23029.750000000025
+SP,limeira,186,22804.26000000002
+RS,pelotas,183,22257.230000000047
+SP,valinhos,181,22101.750000000025
+SP,franca,154,22015.550000000032
+RO,porto velho,108,21890.550000000007
+MG,ipatinga,169,21797.420000000013
+SP,sumare,178,21274.11000000001
+MG,pouso alegre,128,21181.45000000001
+PE,jaboatao dos guararapes,131,21143.170000000006
+MG,nova lima,96,20815.15
+AM,manaus,137,20451.55999999999
+SP,atibaia,154,20343.73000000001
+SC,sao jose,167,20251.460000000006
+SP,braganca paulista,144,20127.620000000024
+SP,embu das artes,157,19998.78000000001
+SP,araraquara,150,19871.850000000017
+SP,rio claro,151,19555.579999999987
+RJ,rio das ostras,130,18998.990000000005
+SP,sao vicente,157,18969.190000000017
+SP,itaquaquecetuba,168,18889.920000000013
+RJ,barra mansa,119,18698.979999999996
+SC,itajai,119,18698.569999999985
+RJ,angra dos reis,83,18693.240000000005
+RS,gravatai,111,18591.02
+PR,ponta grossa,141,18573.479999999996
+SP,itapevi,170,18348.909999999985
+MG,governador valadares,134,18106.350000000006
+SP,jacarei,189,18055.77999999999
+RJ,sao joao de meriti,124,17777.559999999983
+PA,ananindeua,85,17709.439999999988
+RS,novo hamburgo,121,17547.129999999983
+TO,palmas,88,17420.61999999999
+PB,campina grande,67,17410.539999999994
+MG,sete lagoas,126,17263.34999999999
+GO,anapolis,111,17129.879999999983
+RJ,teresopolis,119,17115.28999999999
+SP,botucatu,100,17104.509999999984
+RJ,araruama,74,16889.309999999998
+MG,patos de minas,99,16726.97999999999
+SC,balneario camboriu,97,16609.32999999999
+SP,aracatuba,138,16589.389999999978
+SP,paulinia,127,16475.049999999977
+ES,cariacica,135,16386.67999999998
+BA,vitoria da conquista,88,16234.19999999999
+SP,hortolandia,142,16225.14999999998
+RS,rio grande,121,16189.979999999981
+MG,vicosa,87,16052.34999999999
+RJ,cabo frio,113,16016.51999999998
+ES,cachoeiro de itapemirim,121,15871.629999999983
+MG,pocos de caldas,116,15620.679999999982
+SP,ferraz de vasconcelos,109,15549.529999999982
+RJ,marica,133,15216.259999999977
+RS,passo fundo,112,15163.709999999981
+SC,chapeco,101,15106.109999999979
+PR,sao jose dos pinhais,130,14899.049999999981
+SP,guaratingueta,96,14751.11999999999
+SP,birigui,78,14611.339999999991
+RJ,mage,106,14316.759999999986
+GO,aparecida de goiania,105,14203.979999999985
+MG,varginha,88,13933.09999999999
+AC,rio branco,69,13852.33999999999
+PE,petrolina,62,13759.099999999995
+SC,criciuma,91,13725.079999999987
+MG,itajuba,92,13667.799999999987
+RJ,resende,115,13390.349999999991
+SP,araras,93,13187.379999999985
+RJ,nilopolis,103,13127.179999999988
+SP,santa barbara d'oeste,118,13072.079999999987
+MG,araxa,75,13046.419999999987
+SC,jaragua do sul,88,12924.65999999999
+MG,lavras,80,12790.959999999986
+PE,olinda,89,12690.079999999987
+SP,caieiras,97,12662.82999999999
+MG,ribeirao das neves,98,12584.539999999983
+SP,ourinhos,77,12543.029999999988
+SP,pindamonhangaba,98,12480.279999999988
+SP,itu,129,12266.339999999984
+SP,itapetininga,77,12232.87999999999
+RJ,belford roxo,104,12205.359999999986
+MG,barbacena,79,12201.439999999993
+SP,assis,84,12199.22999999999
+SP,itatiba,97,12049.309999999987
+ES,linhares,64,11925.109999999991
+SP,mogi-guacu,89,11629.819999999992
+SP,sao joao da boa vista,80,11627.80999999999
+SP,caraguatatuba,83,11603.259999999986
+PR,foz do iguacu,86,11506.379999999994
+SP,amparo,63,11395.72999999999
+AP,macapa,53,11352.429999999997
+SC,lages,83,11281.109999999991
+SP,tatui,72,11281.02999999999
+MG,santa luzia,89,11199.169999999987
+RS,sao leopoldo,103,11037.669999999987
+MG,muriae,63,10949.429999999998
+SC,palhoca,90,10910.459999999988
+MG,araguari,54,10869.519999999995
+BA,barreiras,51,10809.029999999997
+SP,votorantim,84,10757.469999999988
+CE,sobral,33,10648.849999999997
+MT,rondonopolis,64,10644.039999999995
+SC,gaspar,29,10623.339999999993
+SC,tubarao,60,10606.129999999997
+ES,guarapari,66,10494.409999999994
+RS,santa cruz do sul,62,10360.87999999999
+SP,varzea paulista,75,10281.379999999994
+BA,porto seguro,39,10241.089999999993
+SP,salto,89,10184.029999999988
+SP,ribeirao pires,107,10149.629999999986
+SP,franco da rocha,108,10073.199999999992
+MG,itabira,77,10069.509999999995
+PR,toledo,70,10053.639999999996
+GO,jatai,54,10040.369999999995
+SP,cacapava,72,9928.069999999992
+SP,itanhaem,74,9727.089999999986
+SP,cajamar,97,9725.379999999988
+MG,caratinga,62,9690.259999999987
+SP,catanduva,72,9680.829999999994
+SP,jau,73,9460.559999999992
+SP,sao roque,75,9433.179999999995
+GO,rio verde,63,9398.509999999998
+SP,bertioga,47,9385.649999999996
+SP,poa,85,9343.44999999999
+RS,cachoeirinha,72,9297.249999999993
+PE,caruaru,63,9265.69999999999
+SP,lins,54,9162.659999999996
+RJ,mesquita,75,9132.019999999991
+SP,mairipora,75,9087.379999999994
+SP,barretos,69,9077.109999999991
+MG,conselheiro lafaiete,82,9061.459999999994
+PR,pato branco,53,9047.63999999999
+RS,bage,62,8936.639999999996
+SP,vinhedo,90,8895.11999999999
+MS,dourados,63,8849.709999999994
+SP,mogi mirim,75,8833.969999999992
+AL,arapiraca,29,8728.709999999997
+PR,pinhais,66,8682.81999999999
+BA,lauro de freitas,72,8632.979999999994
+SP,pirassununga,69,8550.329999999993
+BA,ilheus,69,8546.759999999997
+MG,manhuacu,64,8509.99999999999
+PR,guarapuava,62,8460.549999999994
+SC,brusque,60,8421.549999999994
+SP,itapecerica da serra,93,8399.00999999999
+SP,avare,63,8382.969999999998
+MG,lagoa santa,58,8378.599999999997
+MG,paracatu,62,8376.419999999993
+SP,votuporanga,63,8372.899999999996
+SP,francisco morato,94,8344.169999999993
+BA,luis eduardo magalhaes,36,8343.869999999999
+SP,jaguariuna,60,8312.470000000001
+SP,jandira,84,8260.46999999999
+SP,ubatuba,72,8195.929999999993
+MG,sao joao del rei,66,8168.069999999995
+SP,leme,50,8152.919999999999
+RS,lajeado,50,8068.4099999999935
+BA,itabuna,60,7874.549999999996
+SC,videira,44,7822.349999999998
+MG,teofilo otoni,75,7744.229999999992
+MG,itauna,56,7743.9499999999925
+MG,timoteo,52,7697.869999999995
+SP,sao sebastiao,56,7673.459999999993
+SP,lorena,82,7650.0299999999925
+SP,aruja,68,7606.7799999999925
+MG,nova serrana,49,7447.259999999995
+MS,tres lagoas,42,7431.319999999997
+SP,fernandopolis,52,7415.159999999998
+BA,juazeiro,42,7401.279999999994
+PR,colombo,60,7386.899999999998
+TO,araguaina,38,7384.79
+PR,paranagua,58,7339.459999999994
+RN,parnamirim,57,7305.319999999996
+PR,francisco beltrao,50,7291.5799999999945
+PR,campo mourao,56,7259.519999999994
+MG,ibirite,47,7241.579999999996
+BA,camacari,60,7240.239999999993
+RJ,tres rios,38,7172.619999999998
+MA,imperatriz,40,7171.379999999997
+SP,matao,51,7162.7199999999975
+MG,para de minas,37,7162.079999999998
+PR,paranavai,45,7120.949999999996
+BA,jacobina,23,7029.759999999998
+SP,cubatao,79,6996.029999999992
+RR,boa vista,40,6967.569999999998
+MG,joao monlevade,50,6941.899999999997
+SP,itapira,52,6933.029999999997
+ES,colatina,63,6866.519999999995
+SP,boituva,47,6852.149999999999
+MG,ponte nova,39,6847.889999999999
+MG,unai,54,6825.389999999995
+MG,pirapora,42,6803.069999999996
+BA,eunapolis,36,6788.609999999993
+SC,navegantes,31,6783.169999999997
+MG,patrocinio,45,6747.539999999997
+SP,sertaozinho,61,6724.229999999997
+SP,lencois paulista,43,6720.219999999999
+MG,ouro preto,55,6711.559999999994
+CE,juazeiro do norte,31,6697.999999999996
+PR,apucarana,51,6684.359999999998
+SP,cosmopolis,50,6668.899999999995
+RS,bento goncalves,53,6648.579999999998
+MT,varzea grande,37,6630.349999999997
+RJ,paracambi,35,6571.959999999999
+ES,sao mateus,47,6569.969999999998
+RJ,itaborai,56,6555.849999999995
+SP,peruibe,43,6531.119999999996
+BA,paulo afonso,39,6492.589999999999
+SP,tupa,52,6483.029999999995
+RS,viamao,70,6479.309999999995
+RS,erechim,56,6420.889999999995
+BA,valenca,35,6373.589999999997
+MG,uba,53,6369.759999999997
+SP,itapeva,52,6360.229999999998
+PR,arapongas,32,6325.059999999996
+SP,andradina,40,6302.53
+RS,osorio,35,6251.239999999996
+BA,alagoinhas,40,6249.23
+SP,embu-guacu,46,6244.6799999999985
+MT,primavera do leste,28,6232.809999999996
+RS,alvorada,50,6207.729999999996
+MT,sinop,43,6164.650000000001
+RJ,itaguai,46,6122.539999999996
+SC,itapema,44,6109.869999999999
+SP,cruzeiro,56,6109.499999999994
+SC,sao miguel do oeste,39,6095.819999999996
+MG,guaxupe,37,6081.17
+RS,esteio,39,6068.709999999998
+SP,mococa,33,6020.969999999998
+MG,vespasiano,41,5953.69
+SP,artur nogueira,40,5949.699999999995
+SP,registro,45,5929.57
+CE,caucaia,35,5856.659999999998
+SP,mirassol,29,5850.889999999998
+RJ,queimados,53,5841.849999999997
+PR,umuarama,40,5770.519999999997
+SP,jaboticabal,50,5747.119999999995
+PE,paulista,41,5736.769999999998
+MT,lucas do rio verde,23,5667.759999999999
+SP,olimpia,36,5643.539999999999
+RS,ijui,52,5584.449999999994
+RJ,itaperuna,46,5563.579999999999
+SP,batatais,27,5559.9299999999985
+SC,concordia,47,5503.5899999999965
+GO,valparaiso de goias,37,5437.8499999999985
+MG,ituiutaba,53,5431.169999999997
+RS,guaiba,31,5417.509999999999
+RS,sapucaia do sul,39,5397.839999999998
+SP,adamantina,35,5393.069999999999
+MG,arcos,25,5391.73
+GO,catalao,33,5354.039999999996
+MG,alfenas,43,5350.319999999996
+RS,santo angelo,45,5333.459999999999
+GO,caldas novas,36,5301.629999999998
+PA,santarem,43,5287.669999999996
+GO,formosa,34,5282.15
+MA,balsas,17,5274.43
+MG,curvelo,42,5248.01
+TO,gurupi,24,5229.289999999997
+SP,mongagua,41,5212.529999999999
+RJ,arraial do cabo,28,5176.549999999997
+PA,altamira,25,5168.149999999999
+PR,rolandia,24,5133.9400000000005
+SP,sao jose do rio pardo,44,5106.239999999997
+SP,itupeva,42,5101.709999999999
+RS,santo antonio da patrulha,17,5100.08
+GO,itumbiara,35,5092.2199999999975
+RJ,santo antonio de padua,30,5090.91
+PR,araucaria,54,5086.0999999999985
+PR,uniao da vitoria,29,5081.929999999998
+RJ,barra do pirai,49,5059.199999999998
+MG,pedro leopoldo,40,5057.0099999999975
+PR,mandaguari,18,5039.149999999997
+SP,santo antonio de posse,20,5027.889999999999
+MG,itabirito,28,5012.229999999999
+SP,bebedouro,51,4992.889999999999
+MG,salinas,22,4986.769999999999
+PA,tucurui,16,4976.7
+MT,campo novo do parecis,15,4915.79
+RS,montenegro,32,4910.6
+SP,tremembe,38,4876.029999999999
+SC,sao bento do sul,44,4869.899999999999
+PR,cianorte,39,4863.669999999999
+RJ,armacao dos buzios,28,4817.409999999999
+CE,maracanau,31,4813.330000000001
+MG,sao sebastiao do paraiso,35,4800.049999999998
+MG,bom jesus do galho,4,4795.289999999999
+SC,rio do sul,35,4777.8499999999985
+SP,louveira,44,4777.820000000001
+SP,penapolis,37,4776.579999999999
+SP,campo limpo paulista,47,4773.439999999998
+GO,luziania,33,4761.46
+MT,caceres,25,4750.1900000000005
+SC,joacaba,26,4720.999999999999
+MS,corumba,27,4700.169999999998
+MT,juina,17,4695.32
+PR,telemaco borba,34,4693.490000000001
+RS,capao da canoa,38,4692.089999999998
+BA,jequie,34,4687.84
+MG,bom despacho,38,4680.529999999999
+RJ,sao pedro da aldeia,46,4672.429999999999
+BA,simoes filho,21,4671.48
+SP,capivari,32,4663.71
+SP,piraju,17,4659.089999999998
+PR,fazenda rio grande,29,4655.489999999999
+RN,mossoro,35,4635.469999999999
+SP,vargem grande paulista,43,4634.549999999998
+MG,santa barbara,25,4608.209999999999
+SP,taquaritinga,33,4604.029999999999
+SC,canoinhas,27,4583.01
+SC,cacador,40,4569.379999999999
+SP,dracena,27,4538.05
+RJ,saquarema,45,4534.05
+SP,monte mor,38,4517.199999999999
+MG,tres coracoes,41,4493.830000000002
+RS,alegrete,35,4483.769999999998
+RJ,vassouras,36,4481.9
+MG,sabara,42,4481.780000000001
+RS,cachoeira do sul,30,4480.32
+MG,cataguases,32,4474.87
+MG,extrema,39,4473.030000000001
+RJ,japeri,34,4458.269999999999
+RS,taquara,21,4427.539999999999
+MG,ouro branco,41,4419.23
+MG,mariana,33,4416.579999999998
+RS,uruguaiana,47,4414.059999999997
+MG,formiga,32,4407.940000000001
+RJ,seropedica,33,4391.149999999999
+SC,taio,14,4366.23
+SP,nova odessa,37,4352.709999999999
+RJ,rio bonito,27,4352.109999999999
+CE,pacatuba,5,4317.98
+SP,sao joaquim da barra,34,4302.49
+BA,santo antonio de jesus,29,4296.86
+MG,carangola,25,4281.27
+RS,campo bom,35,4264.8099999999995
+PR,almirante tamandare,35,4255.69
+RS,santana do livramento,20,4248.229999999999
+MG,passos,43,4247.279999999999
+MG,sao lourenco,32,4207.99
+SP,promissao,31,4189.85
+BA,guanambi,36,4189.8099999999995
+SP,monte alegre do sul,6,4181.79
+SC,xanxere,29,4175.87
+MG,coronel fabriciano,40,4149.2
+RO,ariquemes,13,4124.969999999999
+SP,tiete,35,4111.22
+PA,parauapebas,27,4092.0600000000004
+PE,trindade,4,4084.8
+MG,santa vitoria,17,4083.7700000000004
+MT,barra do garcas,25,4076.199999999999
+MG,andradas,12,4070.31
+ES,aracruz,40,4064.0700000000015
+SP,pereira barreto,18,4044.82
+MS,ponta pora,18,4038.51
+PB,patos,16,4036.65
+PA,abaetetuba,11,4028.5700000000006
+SP,orlandia,28,4027.3200000000015
+SP,alvares machado,8,4022.57
+MG,carmo do paranaiba,16,4008.64
+SC,timbo,20,3957.67
+PE,garanhuns,30,3948.48
+SP,santa fe do sul,34,3945.7700000000004
+RJ,valenca,27,3940.46
+PR,cambe,27,3930.67
+SP,itarare,28,3915.3000000000006
+MG,santa rita do sapucai,35,3910.7000000000007
+PI,parnaiba,22,3910.11
+MT,tangara da serra,23,3905.6999999999994
+SP,barra bonita,28,3902.43
+PR,campo largo,36,3849.9900000000002
+CE,russas,9,3843.8700000000003
+ES,guacui,16,3797.29
+SP,ituverava,28,3748.7400000000002
+PB,catole do rocha,6,3742.59
+SP,aparecida,25,3740.96
+MG,ipanema,7,3727.77
+SP,martinopolis,8,3708.09
+MG,piumhii,28,3707.31
+SP,cerqueira cesar,18,3701.5200000000004
+SP,guaira,36,3698.54
+SP,sao pedro,12,3683.54
+RS,panambi,17,3640.99
+PA,castanhal,21,3628.6200000000013
+RJ,miguel pereira,28,3602.2000000000007
+PA,maraba,22,3597.17
+CE,iguatu,14,3538.2900000000004
+GO,posse,15,3520.3500000000004
+SC,tijucas,30,3504.74
+GO,pires do rio,12,3500.8299999999995
+MT,alta floresta,12,3495.5499999999993
+MG,januaria,22,3471.229999999999
+PR,marechal candido rondon,30,3469.709999999999
+RJ,casimiro de abreu,20,3458.330000000001
+SP,ibiuna,31,3439.52
+GO,trindade,24,3425.5699999999997
+BA,campo formoso,10,3419.13
+RO,ji-parana,17,3412.040000000001
+RJ,bom jesus do itabapoana,20,3405.9100000000008
+RS,dois irmaos,17,3398.76
+BA,teixeira de freitas,28,3386.1800000000003
+GO,mineiros,25,3379.3
+RS,sapiranga,23,3375.7000000000003
+ES,viana,21,3371.8200000000006
+SP,itapolis,28,3363.9899999999993
+MT,sorriso,20,3342.75
+SC,indaial,26,3334.7400000000007
+MG,espera feliz,19,3315.75
+MG,frutal,24,3310.4600000000005
+PI,picos,17,3300.4300000000003
+SP,cerquilho,30,3299.91
+RS,sao luiz gonzaga,15,3298.01
+SP,cachoeira paulista,25,3291.9999999999995
+MT,nova xavantina,10,3274.69
+SC,biguacu,22,3270.23
+RS,trindade do sul,4,3266.99
+MA,bacabal,11,3243.71
+BA,ipira,6,3232.7799999999997
+SC,ituporanga,15,3225.16
+PR,mandaguacu,4,3222.0
+RS,farroupilha,27,3213.03
+BA,valente,9,3209.58
+SP,serra negra,13,3202.5299999999997
+SP,campos do jordao,25,3201.100000000001
+CE,itapaje,6,3198.6800000000003
+SP,ilhabela,44,3180.3800000000006
+RS,ibiruba,20,3155.8
+RS,guapore,18,3153.150000000001
+MG,cambui,22,3133.7400000000002
+SE,itabaiana,15,3125.7700000000004
+RS,gramado,29,3123.3400000000006
+SP,quata,12,3119.56
+CE,crato,18,3100.66
+SP,aguas de lindoia,22,3092.5900000000006
+SP,capao bonito,28,3078.9700000000007
+SP,juquitiba,21,3073.8700000000003
+SC,camboriu,27,3058.1900000000005
+SP,sao manuel,20,3052.3900000000003
+BA,ibotirama,7,3032.3900000000003
+SC,porto uniao,14,3023.6500000000005
+SP,pederneiras,21,3007.0699999999997
+SP,macatuba,12,2984.6400000000012
+BA,cicero dantas,9,2974.15
+SP,porto feliz,21,2974.0699999999997
+SC,santo amaro da imperatriz,11,2972.31
+SC,imbituba,31,2968.4700000000007
+RJ,guapimirim,21,2967.2599999999998
+SP,barrinha,18,2965.14
+SC,braco do norte,20,2962.470000000001
+MG,janauba,16,2952.26
+RJ,paraiba do sul,18,2949.57
+SP,presidente venceslau,22,2940.1899999999996
+MG,congonhas,30,2938.6100000000006
+RS,santa rosa,32,2922.140000000001
+SP,garca,27,2918.4100000000003
+SP,jales,28,2918.1500000000005
+SP,ibitinga,22,2911.2600000000007
+ES,marataizes,16,2907.270000000001
+SP,pedreira,36,2893.600000000001
+SP,monte azul paulista,19,2887.9100000000003
+ES,alegre,17,2884.07
+PR,medianeira,21,2883.5300000000007
+SC,curitibanos,20,2878.94
+PE,cabo de santo agostinho,21,2877.95
+MG,almenara,14,2872.15
+MG,alem paraiba,28,2870.56
+MG,monte carmelo,23,2869.1400000000003
+MG,claudio,20,2867.0700000000006
+PR,matinhos,27,2862.1500000000015
+PR,castro,22,2847.190000000001
+SP,cunha,14,2845.1200000000003
+RS,cruz alta,30,2842.1100000000006
+BA,bom jesus da lapa,9,2829.6300000000006
+SP,castilho,10,2822.21
+RS,encantado,11,2807.1700000000005
+MS,maracaju,13,2791.96
+SP,santa isabel,28,2785.6600000000008
+RS,estancia velha,20,2782.099999999999
+RJ,paraty,19,2780.7700000000004
+PA,rondon do para,9,2780.13
+RJ,parati,13,2779.7000000000003
+SP,mairinque,24,2772.12
+SP,paraguacu paulista,20,2766.8
+RS,venancio aires,26,2764.6200000000003
+MG,machado,21,2761.92
+MT,agua boa,18,2758.87
+RN,pau dos ferros,9,2745.5499999999997
+SP,pirapora do bom jesus,16,2744.66
+RN,alto do rodrigues,8,2737.46
+RS,imbe,13,2727.9500000000007
+BA,itapetinga,18,2727.1200000000003
+RN,caico,10,2723.2
+SP,holambra,23,2719.2000000000007
+SP,bariri,15,2706.4499999999994
+MG,espinosa,6,2705.0900000000006
+RS,tramandai,25,2703.52
+MG,santana do paraiso,16,2696.8200000000006
+MG,taiobeiras,13,2684.71
+MG,jacutinga,18,2670.8200000000006
+SC,garopaba,22,2669.1000000000004
+SC,itapiranga,11,2667.18
+SP,ipero,18,2659.2799999999997
+PE,escada,10,2658.4300000000003
+PA,pacaja,6,2651.0599999999995
+ES,venda nova do imigrante,15,2647.8299999999995
+RJ,natividade,15,2645.3700000000003
+CE,aracati,21,2629.54
+BA,brumado,21,2628.8500000000004
+PE,camaragibe,33,2625.08
+SP,rancharia,21,2623.29
+CE,quixada,12,2620.67
+MG,buritizeiro,8,2611.19
+RJ,cordeiro,24,2604.86
+SP,tapiratiba,12,2601.2200000000003
+SE,estancia,9,2594.6500000000005
+MG,sao joao nepomuceno,14,2594.0000000000005
+SP,novo horizonte,16,2588.3999999999996
+MG,oliveira,22,2579.0
+PR,marialva,16,2573.17
+SP,presidente epitacio,23,2572.5200000000004
+MG,capelinha,19,2562.9600000000005
+RS,carlos barbosa,19,2554.7900000000004
+MS,aparecida do taboado,7,2531.9
+MG,monte siao,20,2530.28
+SP,piedade,22,2523.8700000000003
+RS,feliz,14,2523.4300000000003
+MG,pitangui,22,2517.2300000000005
+MG,ouro fino,16,2511.8399999999997
+BA,riachao do jacuipe,5,2502.4
+PR,missal,7,2490.76
+MG,araujos,5,2490.5000000000005
+MG,caete,27,2482.9700000000003
+MG,sao gotardo,20,2479.380000000001
+MG,joao pinheiro,16,2475.31
+BA,dias d'avila,23,2468.4500000000007
+SP,piracaia,21,2466.93
+MT,paranatinga,2,2463.29
+MG,manhumirim,16,2461.7799999999997
+SP,bonfim paulista,18,2457.3700000000003
+PR,irati,22,2455.2200000000003
+PE,vitoria de santo antao,15,2455.15
+SP,santa cruz do rio pardo,34,2442.480000000001
+RJ,barra de sao joao,13,2440.8500000000004
+ES,nova venecia,19,2439.9
+MG,diamantina,27,2424.2800000000007
+PI,floriano,18,2424.0200000000004
+RS,canela,17,2418.6300000000006
+SP,taquarituba,15,2418.620000000001
+CE,crateus,9,2407.76
+MG,coromandel,25,2403.9300000000003
+RS,quarai,4,2402.99
+MG,nanuque,25,2395.9700000000007
+RS,veranopolis,18,2394.040000000001
+BA,senhor do bonfim,18,2387.3799999999997
+CE,tiangua,9,2377.09
+PE,abreu e lima,11,2376.9499999999994
+SP,cravinhos,24,2363.95
+RS,sao gabriel,23,2362.8500000000004
+SP,americo brasiliense,17,2360.1000000000004
+SP,monte alto,32,2355.0100000000007
+RJ,iguaba grande,19,2348.6
+GO,goiatuba,10,2347.44
+SP,socorro,19,2319.45
+SC,icara,21,2317.340000000001
+PE,salgueiro,17,2315.95
+PR,dois vizinhos,27,2311.9199999999987
+RS,santiago,26,2304.7000000000007
+MT,querencia,10,2302.62
+SP,ilha solteira,24,2299.4400000000005
+RS,vacaria,21,2294.0799999999995
+SE,nossa senhora do socorro,14,2282.919999999999
+MG,brumadinho,26,2258.2300000000005
+PE,ouricuri,8,2246.8599999999997
+SC,ararangua,18,2246.55
+MT,comodoro,7,2245.0200000000004
+SP,itaporanga,12,2237.28
+RS,cruzeiro do sul,3,2235.9
+RJ,paty do alferes,13,2234.66
+PR,cornelio procopio,24,2234.17
+MG,tres pontas,19,2228.2100000000005
+MA,codo,7,2224.82
+GO,aguas lindas de goias,24,2219.9100000000008
+PA,novo progresso,5,2219.01
+RJ,pirai,15,2218.1600000000003
+CE,eusebio,13,2217.51
+ES,piuma,17,2216.1800000000003
+GO,inhumas,16,2210.8300000000004
+SP,laranjal paulista,17,2209.3300000000004
+MG,bambui,18,2206.6700000000005
+BA,mucuri,7,2203.67
+SC,laguna,14,2202.73
+PB,pianco,1,2200.0
+PA,nova esperanca do piria,1,2199.0
+MS,nova andradina,11,2194.87
+PE,carpina,10,2194.76
+RJ,bom jardim,14,2189.4500000000003
+MG,camanducaia,9,2180.67
+MG,varzea da palma,11,2171.77
+MG,matias barbosa,13,2169.86
+PE,santa cruz do capibaribe,11,2169.370000000001
+SP,rio grande da serra,25,2169.31
+RS,marau,22,2167.3399999999997
+RJ,pinheiral,14,2165.19
+MG,guarani,7,2164.42
+MT,colider,8,2161.73
+SP,espirito santo do pinhal,18,2160.0200000000004
+AL,sao sebastiao,1,2159.98
+PI,sao raimundo nonato,7,2145.3900000000003
+RS,sao lourenco do sul,14,2135.38
+RS,sao borja,18,2124.7400000000002
+SP,santa rita do passa quatro,18,2123.9700000000003
+RJ,sao joao da barra,15,2115.54
+RS,estrela,15,2113.2000000000003
+PA,tailandia,4,2113.18
+GO,cristalina,8,2112.65
+PR,rio negro,15,2105.8700000000003
+MG,paraisopolis,15,2101.6600000000003
+GO,ipameri,12,2100.55
+SC,penha,15,2092.3900000000003
+SP,viradouro,18,2081.5400000000004
+PR,antonina,10,2077.57
+SP,conchal,19,2075.2400000000002
+MG,nova era,15,2074.71
+PE,taquaritinga do norte,6,2064.91
+MG,lagoa grande,4,2060.89
+MG,santos dumont,22,2056.3000000000006
+PE,serra talhada,10,2053.1800000000003
+AL,teotonio vilela,7,2043.88
+RJ,cambuci,8,2042.79
+PR,lapa,14,2039.2
+PA,paragominas,18,2033.6500000000003
+SP,ipua,4,2031.4900000000002
+RS,carazinho,23,2030.9300000000005
+RJ,sao fidelis,23,2029.2500000000002
+SP,junqueiropolis,15,2029.2400000000002
+SC,fraiburgo,13,2028.5700000000002
+GO,ipora,15,2025.9900000000002
+BA,nucleo residencial pilar,8,2024.35
+SC,cocal do sul,4,2015.29
+PR,palmeira,12,2013.3200000000006
+BA,cruz das almas,18,2007.2400000000002
+MA,presidente dutra,11,2000.9800000000002
+MG,conselheiro pena,15,2000.5600000000002
+SE,cedro de sao joao,3,1999.99
+MG,engenheiro navarro,1,1997.0
+PR,laranjeiras do sul,19,1995.5700000000006
+CE,ico,8,1990.88
+PE,agrestina,1,1989.0
+GO,goianesia,17,1987.48
+MG,sacramento,13,1986.5700000000008
+SP,aguai,9,1985.5500000000004
+SP,miguelopolis,14,1984.27
+ES,anchieta,14,1983.8000000000002
+RJ,cantagalo,17,1981.4800000000002
+RO,vilhena,16,1973.95
+RS,tres de maio,12,1969.0500000000002
+SP,cesario lange,13,1966.5
+PB,sape,2,1959.99
+MG,barao de cocais,18,1958.4000000000003
+SE,lagarto,11,1955.4300000000003
+SC,bombinhas,15,1935.4100000000003
+PR,goioere,11,1935.2800000000002
+PR,sao mateus do sul,15,1933.95
+MG,guanhaes,18,1931.4500000000003
+SC,campos novos,14,1929.6899999999998
+PR,palmas,19,1921.38
+RS,triunfo,11,1918.5300000000004
+RJ,cachoeiras de macacu,20,1918.2600000000004
+MT,mirassol d'oeste,14,1912.0200000000004
+MS,navirai,8,1910.88
+MG,santo antonio do monte,14,1909.1200000000001
+SP,pompeia,17,1907.08
+GO,ceres,7,1905.47
+AL,maragogi,5,1897.05
+PR,pinhalao,7,1894.94
+GO,piracanjuba,10,1893.26
+BA,caetite,10,1892.2999999999997
+BA,serrinha,14,1889.14
+ES,santa maria de jetiba,15,1888.9700000000003
+SP,santo anastacio,17,1884.6000000000004
+PE,parnamirim,4,1884.22
+SP,auriflama,10,1871.6600000000003
+MT,paranaita,4,1858.7500000000005
+RS,eldorado do sul,15,1853.4800000000002
+PR,jandaia do sul,8,1839.2500000000002
+MG,campo belo,21,1836.3400000000001
+MG,itanhandu,13,1830.08
+GO,porangatu,13,1828.1500000000003
+PE,igarassu,11,1826.3800000000003
+PR,guaratuba,9,1821.88
+SP,cajati,16,1821.3200000000004
+PB,cajazeiras,11,1818.1600000000005
+PE,gravata,10,1806.1900000000003
+BA,santo amaro,10,1805.9299999999998
+RO,cacoal,12,1801.47
+TO,paraiso do tocantins,10,1799.0400000000002
+PR,mariental,1,1799.0
+MG,eloi mendes,10,1795.39
+MA,caxias,16,1790.5500000000002
+SP,nova granada,19,1790.3300000000004
+SP,osvaldo cruz,16,1786.4600000000003
+MG,esmeraldas,14,1780.97
+GO,novo gama,13,1777.0500000000004
+SP,fartura,10,1771.41
+SP,pariquera-acu,15,1765.1000000000001
+PR,quatro barras,18,1763.66
+SP,palmital,18,1760.1600000000003
+SP,itatinga,4,1760.15
+ES,itaguacu,7,1758.0300000000002
+SP,itai,10,1757.5800000000002
+RS,santa vitoria do palmar,12,1750.7499999999998
+RS,parobe,12,1750.4800000000002
+GO,uruacu,17,1750.0200000000002
+PE,sanharo,3,1748.0
+MG,buritis,13,1740.5700000000002
+GO,santa fe de goias,4,1737.6899999999998
+CE,beberibe,3,1736.7
+PR,sarandi,17,1734.9300000000005
+MG,igarape,9,1734.4700000000003
+MG,abaete,12,1732.8100000000004
+BA,irece,13,1729.5200000000002
+PR,bandeirantes,13,1728.2000000000005
+MG,santa juliana,8,1723.3899999999999
+RS,charqueadas,17,1721.4100000000003
+RJ,itaocara,16,1720.65
+PB,esperanca,6,1720.38
+SC,mafra,25,1719.6300000000003
+SC,xaxim,10,1718.5800000000002
+BA,santa maria da vitoria,13,1710.5500000000004
+PA,ourilandia do norte,5,1710.0800000000002
+MG,itamarandiba,8,1706.9900000000002
+PR,loanda,13,1704.36
+MG,caxambu,16,1700.7300000000002
+RS,camaqua,12,1693.8500000000006
+CE,camocim,8,1686.29
+MG,santana do jacare,4,1685.79
+MG,lagoa da prata,10,1685.69
+SC,barra velha,15,1684.01
+SC,morro da fumaca,7,1676.0
+SC,sao joao batista,10,1675.2200000000003
+SP,morro agudo,9,1670.9500000000005
+MG,leopoldina,17,1667.7700000000004
+MG,sao joaquim de bicas,8,1663.2800000000002
+BA,esplanada,5,1660.9
+SP,santa rosa de viterbo,13,1658.4200000000003
+PE,gameleira,4,1657.98
+MG,iturama,14,1655.5500000000002
+SP,itajobi,10,1653.9500000000003
+MG,mantena,11,1652.2200000000003
+SP,porto ferreira,26,1646.22
+PR,cafelandia,11,1645.1100000000001
+MG,carmo do rio claro,9,1642.42
+MG,carmo do cajuru,10,1638.44
+PR,jaguariaiva,17,1634.5900000000001
+PE,catende,7,1630.18
+MG,carmopolis de minas,5,1629.78
+SP,caconde,10,1628.19
+RJ,conceicao de macabu,12,1626.47
+PE,bom conselho,7,1624.93
+RS,taquari,11,1619.2800000000002
+MG,bocaiuva,13,1618.2700000000002
+RS,lagoa vermelha,14,1616.2500000000002
+RJ,santo amaro de campos,6,1611.7800000000002
+SP,paraibuna,10,1610.99
+SP,santa adelia,15,1609.65
+SP,bom jesus dos perdoes,17,1608.73
+SP,guariba,14,1608.4299999999998
+PR,piraquara,14,1604.5099999999998
+PA,jacunda,6,1601.71
+ES,castelo,18,1600.8000000000002
+SP,jardinopolis,13,1600.0500000000002
+MA,loreto,1,1599.99
+MS,coxim,11,1598.75
+PR,ampere,8,1595.2700000000002
+RS,crissiumal,2,1589.0
+RS,sao sebastiao do cai,12,1588.8400000000001
+MA,vitorino freire,3,1588.0
+ES,montanha,10,1586.54
+SP,pirajui,12,1583.5200000000002
+SP,piratininga,8,1583.28
+PR,nova esperanca,8,1579.78
+SC,pomerode,9,1579.36
+PE,belo jardim,11,1578.6300000000003
+TO,porto nacional,8,1577.68
+GO,niquelandia,13,1577.6699999999998
+PB,pombal,6,1577.5000000000005
+MG,passa quatro,9,1576.66
+SP,candido mota,16,1573.2900000000002
+MS,chapadao do sul,14,1569.7900000000002
+ES,afonso claudio,11,1568.7700000000002
+PA,canaa dos carajas,9,1565.9299999999998
+GO,minacu,11,1561.62
+RS,palmeira das missoes,16,1559.51
+MS,sidrolandia,11,1557.76
+MG,visconde do rio branco,18,1557.3400000000004
+MT,pontes e lacerda,9,1556.77
+SP,reginopolis,3,1552.99
+MG,vazante,6,1549.63
+SC,sao francisco do sul,16,1549.0800000000002
+CE,ipueiras,3,1547.2900000000002
+RJ,miracema,17,1547.2600000000002
+MA,nova olinda do maranhao,4,1546.4
+RS,ronda alta,6,1544.3300000000004
+CE,campos sales,4,1543.9
+MG,conceicao das alagoas,3,1542.4
+PI,sao joao do piaui,5,1541.8000000000002
+MG,boa esperanca,11,1539.8200000000002
+RO,costa marques,2,1534.9
+PE,ipojuca,15,1530.3000000000002
+RS,toropi,3,1529.9
+CE,brejo santo,10,1529.86
+RJ,itatiaia,18,1526.46
+MG,periquito,2,1526.0
+PR,mangueirinha,8,1524.7700000000002
+MS,cassilandia,5,1524.5
+PE,petrolandia,9,1520.4900000000002
+ES,ibatiba,9,1518.78
+SP,embu,11,1517.8800000000003
+RS,mostardas,11,1517.8300000000002
+RJ,quissama,11,1513.9700000000003
+SP,tambau,19,1513.4300000000003
+SC,faxinal dos guedes,11,1512.73
+SP,ibate,12,1512.6
+MG,mata verde,6,1512.5300000000004
+SP,aracoiaba da serra,11,1511.5700000000002
+MG,lambari,8,1506.47
+SP,pacaembu,6,1505.2900000000002
+CE,nova russas,7,1504.9400000000003
+MG,entre rios de minas,7,1503.86
+SC,imbuia,4,1501.88
+GO,santa helena de goias,9,1499.7300000000002
+RJ,sao francisco de itabapoana,15,1497.76
+TO,alvorada,6,1494.47
+RS,teutonia,14,1493.6000000000001
+CE,nova olinda,3,1490.8
+PI,corrente,4,1489.9
+PA,quatro bocas,5,1486.99
+BA,catu,10,1486.97
+SP,jose bonifacio,12,1486.34
+RJ,porto real,7,1484.6
+BA,pojuca,13,1481.0900000000001
+CE,cruz,7,1480.58
+GO,morrinhos,14,1479.7900000000004
+PR,siqueira campos,9,1478.08
+GO,quirinopolis,14,1475.95
+MG,piranguinho,9,1475.65
+SC,garuva,5,1467.38
+RJ,aperibe,12,1464.9399999999998
+RS,chapada,4,1463.19
+PR,andira,11,1462.1800000000003
+RS,dom pedrito,10,1461.9300000000003
+SC,correia pinto,11,1454.23
+MG,paraguacu,12,1452.8500000000001
+BA,ibitita,1,1450.0
+SC,lauro muller,8,1449.57
+RN,currais novos,7,1448.19
+MA,sao jose de ribamar,14,1444.8200000000002
+RS,flores da cunha,12,1439.45
+MS,fatima do sul,4,1436.2900000000002
+ES,marilandia,8,1436.07
+SP,altinopolis,4,1428.8
+SC,balneario picarras,8,1426.81
+PA,redencao,12,1423.2500000000002
+PB,queimadas,5,1422.9
+MT,itauba,5,1420.98
+RS,torres,17,1416.23
+RJ,carmo,12,1415.1900000000003
+BA,camamu,8,1411.82
+SP,jarinu,18,1410.4800000000002
+MG,nova ponte,9,1409.4900000000002
+MG,baependi,8,1409.0400000000002
+SC,orleans,8,1408.59
+ES,sao gabriel da palha,13,1406.8000000000002
+SP,tanabi,11,1404.39
+MG,ipaba,8,1403.5
+PB,santa rita,6,1401.7500000000002
+RS,arroio do meio,9,1400.22
+RJ,boa esperanca,1,1399.99
+SP,bastos,17,1399.6000000000001
+ES,baixo guandu,8,1399.1
+RS,campinas do sul,6,1398.89
+BA,formosa do rio preto,3,1398.13
+MG,mutum,8,1397.94
+MS,paranaiba,14,1396.24
+SP,bocaina,6,1391.9
+MG,bonfinopolis de minas,2,1387.2
+PA,sao felix do xingu,8,1382.6999999999998
+SP,biritiba-mirim,10,1381.7199999999998
+RN,joao camara,2,1379.8000000000002
+RS,bom retiro do sul,2,1379.0
+SC,guaramirim,13,1377.0800000000002
+CE,santana do acarau,4,1376.8899999999999
+GO,senador canedo,16,1375.5700000000002
+MG,jequitinhonha,11,1372.37
+SP,divinolandia,7,1370.6800000000003
+ES,vila valerio,8,1369.4
+GO,alto paraiso de goias,9,1367.3400000000004
+MG,ibia,8,1367.2900000000002
+SP,itabera,7,1366.14
+CE,acarau,8,1364.9600000000003
+MG,itapecerica,13,1363.28
+MG,aracuai,9,1362.98
+MG,corinto,11,1362.8600000000001
+SP,pitangueiras,16,1362.6200000000003
+SP,iguape,14,1359.5700000000004
+MG,malacacheta,7,1355.6499999999999
+RS,campestre da serra,2,1348.99
+PE,afogados da ingazeira,8,1345.98
+PI,altos,5,1345.39
+RN,upanema,3,1343.6000000000004
+MG,aguas formosas,5,1341.6999999999998
+PB,pirpirituba,1,1340.0
+RS,girua,10,1335.2800000000002
+MA,sao joao dos patos,7,1333.0800000000002
+MG,tupaciguara,13,1331.21
+PE,sao bento do una,4,1328.3899999999999
+RS,casca,7,1326.2700000000002
+SP,tabapua,12,1322.96
+GO,sao miguel do araguaia,5,1321.15
+SC,apiuna,7,1320.6
+SP,pirapozinho,14,1319.37
+MG,conceicao do mato dentro,12,1317.9100000000003
+PI,guadalupe,4,1313.7
+SC,itaiopolis,8,1313.59
+SP,sao miguel arcanjo,13,1311.0900000000001
+MS,caarapo,4,1310.4900000000002
+RS,cangucu,12,1310.1800000000003
+PI,fronteiras,3,1308.8000000000002
+MG,dores de campos,8,1308.1399999999999
+SP,itapui,7,1307.0900000000001
+BA,itamaraju,11,1304.23
+PR,ibipora,12,1303.38
+CE,barbalha,6,1302.98
+PE,barreiros,5,1302.1599999999999
+SP,pinhalzinho,12,1300.42
+MG,barra longa,1,1300.0
+SP,barao ataliba nogueira,1,1300.0
+BA,tapiramuta,2,1298.99
+SP,sao simao,10,1297.8899999999999
+GO,neropolis,7,1297.22
+MG,simonesia,8,1295.8799999999999
+CE,morada nova,9,1295.28
+MG,astolfo dutra,11,1294.5200000000002
+MG,barroso,11,1289.96
+BA,alcobaca,4,1289.78
+PR,jacarezinho,16,1289.3600000000001
+PA,xinguara,9,1282.2199999999998
+PE,bezerros,10,1277.3899999999999
+SP,mirandopolis,13,1274.9900000000002
+RS,tres passos,11,1270.21
+SP,agudos,16,1265.3
+PR,realeza,6,1264.26
+CE,pacajus,6,1262.5900000000001
+SP,casa branca,13,1261.58
+SC,gravatal,6,1260.27
+SP,cordeiropolis,15,1260.05
+SP,teodoro sampaio,12,1259.77
+SP,itariri,6,1259.3200000000002
+SP,balsamo,6,1257.23
+SP,duartina,10,1252.67
+SP,aluminio,13,1252.15
+SP,iracemapolis,18,1251.88
+MG,areado,6,1246.69
+GO,campinorte,7,1244.69
+RO,pimenta bueno,7,1243.79
+BA,vera cruz,7,1243.52
+RJ,italva,12,1243.0900000000001
+PA,sao miguel do guama,5,1240.79
+RJ,mendes,12,1240.75
+MG,botelhos,8,1240.0100000000002
+AL,penedo,8,1239.8700000000001
+PB,guarabira,10,1239.68
+PE,bonito,5,1235.79
+SP,ouroeste,11,1235.19
+RS,ivoti,13,1235.1100000000001
+RN,parelhas,4,1233.8899999999999
+SP,dois corregos,11,1233.69
+SP,descalvado,13,1231.7400000000002
+MG,buenopolis,4,1231.38
+PE,saloa,3,1231.0
+RS,nova prata,16,1230.94
+PE,venturosa,2,1228.9
+SP,ipaussu,7,1228.72
+MA,santa ines,12,1226.8799999999999
+PA,marituba,14,1224.29
+AL,coruripe,3,1222.3
+SP,guararapes,18,1220.8400000000001
+SC,capinzal,10,1220.55
+PR,primeiro de maio,7,1216.67
+RS,espumoso,7,1210.71
+GO,silvania,7,1208.79
+MG,divino,13,1208.59
+PE,palmares,8,1206.8200000000002
+AP,santana,9,1202.64
+MG,sao goncalo do sapucai,8,1202.5
+BA,coaraci,4,1201.8799999999999
+PR,assis chateaubriand,12,1200.31
+RO,alto paraiso,1,1200.0
+MT,bom jesus do araguaia,1,1199.9
+PB,passagem,1,1199.0
+GO,sao luis de montes belos,7,1196.37
+BA,riacho de santana,4,1194.7
+SP,santa gertrudes,11,1194.21
+ES,jaguare,13,1193.95
+MG,sao francisco,12,1193.6200000000001
+MG,rio pomba,6,1192.8600000000001
+RJ,sao jose do vale do rio preto,12,1192.21
+PE,sao lourenco da mata,11,1190.96
+AM,coari,1,1190.65
+SP,guararema,11,1189.56
+ES,domingos martins,9,1188.3
+CE,ubajara,3,1178.9
+SP,parapua,8,1178.3999999999999
+SC,sombrio,10,1175.92
+RS,igrejinha,17,1173.0300000000002
+SC,schroeder,9,1168.69
+RS,tapejara,9,1165.13
+MA,cedral,3,1164.9
+SP,saltinho,5,1164.79
+MG,perdizes,8,1163.3100000000002
+PB,brejo do cruz,1,1160.0
+CE,limoeiro do norte,11,1156.67
+TO,guarai,4,1156.6000000000001
+CE,jaguaruana,4,1155.15
+RS,itaqui,9,1154.38
+RJ,areal,7,1152.18
+SP,sao lourenco da serra,12,1151.95
+SP,urupes,10,1150.14
+SP,salesopolis,10,1146.52
+MG,arapora,5,1144.38
+PA,conceicao do araguaia,7,1143.8899999999999
+SC,forquilhinha,13,1143.8500000000001
+MG,carandai,11,1143.5
+GO,uruana,3,1142.29
+PR,santo antonio da platina,12,1140.6100000000001
+RS,terra de areia,5,1137.29
+SC,celso ramos,2,1136.79
+BA,catu de abrantes,2,1135.99
+BA,camacan,6,1134.67
+CE,jijoca de jericoacoara,4,1130.9
+SP,santo antonio do pinhal,2,1128.9
+MA,colinas,3,1128.87
+RJ,papucaia,10,1126.77
+BA,casa nova,6,1126.19
+AL,delmiro gouveia,4,1125.8
+MT,aripuana,8,1124.7800000000002
+MA,timon,11,1123.7199999999998
+SP,charqueada,10,1122.67
+SC,rio negrinho,13,1121.19
+CE,itapipoca,10,1121.08
+SC,sao joaquim,9,1118.98
+BA,inhambupe,7,1117.7800000000002
+ES,santa teresa,10,1117.36
+RJ,goitacazes,11,1116.3400000000001
+MG,raul soares,12,1115.51
+RS,santo augusto,8,1115.08
+SP,maracai,8,1114.5800000000002
+RS,butia,6,1112.69
+MG,monte belo,5,1109.78
+GO,chapadao do ceu,8,1108.57
+RS,nova roma do sul,1,1106.99
+SC,herval d'oeste,9,1106.7399999999998
+CE,redencao,4,1104.6799999999998
+MT,canarana,10,1103.73
+BA,entre rios,6,1103.4
+RN,caicara do norte,1,1099.0
+SP,santo antonio do aracangua,1,1099.0
+SP,guarei,5,1098.29
+ES,boa esperanca,7,1097.58
+SP,pontal,12,1097.3799999999999
+AL,palmeira dos indios,8,1094.4099999999999
+MG,turmalina,8,1093.69
+CE,reriutaba,3,1093.32
+BA,candeias,12,1091.18
+BA,prado,5,1090.79
+GO,goianapolis,4,1086.98
+MG,sao jose da lapa,8,1086.5800000000002
+MT,alto araguaia,5,1085.73
+PR,pontal do parana,8,1084.26
+GO,goias,8,1084.21
+PA,barcarena,6,1084.17
+PA,braganca,9,1083.96
+BA,mata de sao joao,11,1083.55
+PR,sao miguel do iguacu,9,1079.3
+MG,ervalia,7,1076.83
+SP,brotas,12,1073.08
+PE,toritama,5,1072.79
+RS,capao do leao,4,1072.25
+PE,araripina,11,1070.58
+GO,acreuna,7,1070.43
+MT,confresa,7,1065.6499999999999
+SP,conchas,8,1064.45
+MG,sao joao evangelista,6,1062.76
+PR,campina grande do sul,9,1062.57
+RJ,sumidouro,10,1060.6799999999998
+RN,caraubas,3,1059.29
+SP,patrocinio paulista,2,1059.2
+PR,ibaiti,11,1057.3600000000001
+MG,pompeu,11,1055.18
+SP,pirangi,7,1055.0900000000001
+RS,frederico westphalen,14,1053.45
+MG,catas altas,5,1052.85
+AL,santana do mundau,3,1052.8
+BA,buerarema,3,1051.8
+PR,itapejara d'oeste,6,1049.9
+PR,nova prata do iguacu,6,1049.78
+SP,engenheiro coelho,12,1049.48
+PR,godoy moreira,1,1049.0
+RJ,santa maria madalena,7,1046.0900000000001
+MG,prata,10,1044.58
+MS,costa rica,12,1043.6599999999999
+PI,valenca do piaui,4,1043.0
+PB,sousa,7,1042.59
+MG,capinopolis,11,1042.1799999999998
+SP,pedregulho,2,1039.4
+PB,alhandra,2,1037.0
+CE,cascavel,5,1035.66
+RS,arroio dos ratos,9,1034.18
+GO,rubiataba,7,1034.09
+SP,aguas da prata,10,1028.28
+SP,rio das pedras,10,1027.6399999999999
+SC,ibirama,13,1026.5
+RS,jaguarao,8,1025.29
+SP,sao sebastiao da grama,4,1024.79
+ES,pinheiros,8,1024.3200000000002
+SP,buritama,9,1024.24
+PR,colorado,6,1022.78
+SP,cajobi,8,1018.4300000000001
+PE,lagoa grande,4,1018.36
+RJ,japuiba,5,1017.58
+SP,oriente,3,1017.27
+RS,garibaldi,9,1014.8
+MG,mar de espanha,9,1014.72
+PA,picarra,1,1014.5999999999999
+RS,xangri-la,8,1013.5799999999999
+GO,itaberai,6,1012.08
+MG,raposos,11,1009.52
+MG,cristina,7,1009.42
+RS,bom principio,6,1003.1099999999999
+GO,serranopolis,3,1002.88
+MA,pedreiras,3,1002.69
+SP,pilar do sul,12,1002.36
+RN,macau,5,998.88
+BA,conceicao do coite,9,997.8899999999999
+SP,taruma,9,997.7199999999999
+SP,primavera,9,996.7799999999999
+PI,campo maior,7,993.66
+PR,ortigueira,8,993.29
+SC,araquari,11,993.2499999999999
+MS,bonito,8,991.4699999999999
+BA,itaberaba,9,989.26
+MG,sarzedo,18,987.9300000000001
+MG,sao jose da barra,6,987.14
+PE,tabira,5,986.88
+GO,cacu,8,982.68
+BA,seabra,6,982.5
+SP,tarabai,5,982.35
+SP,luis antonio,7,980.08
+AL,inhapi,2,979.9
+BA,santo estevao,5,979.81
+RJ,mangaratiba,12,974.84
+SP,cosmorama,6,973.98
+MG,eugenopolis,5,973.87
+MS,rio brilhante,11,972.2799999999999
+SP,salto de pirapora,12,970.59
+ES,sao jose do calcado,6,970.18
+PE,lagoa dos gatos,3,969.99
+PB,mamanguape,6,969.75
+PR,arapoti,9,966.9699999999999
+MG,fervedouro,8,965.7599999999999
+MT,sapezal,8,964.8199999999999
+SP,estiva gerbi,7,964.26
+PA,uruara,6,962.4000000000001
+SP,lucelia,12,961.3499999999999
+AC,cruzeiro do sul,3,957.79
+RS,nova santa rita,5,954.78
+PR,munhoz de melo,4,953.89
+CE,hidrolandia,7,953.77
+MG,aimores,10,951.37
+GO,abadiania,1,949.99
+MG,fronteira,6,949.6600000000001
+TO,cristalandia,3,948.69
+SP,monte aprazivel,10,948.11
+PE,dormentes,2,946.8
+SC,benedito novo,6,945.74
+SP,cardoso,6,944.8100000000001
+PE,condado,4,944.8
+PR,paicandu,10,943.16
+SC,piratuba,5,941.48
+SC,palma sola,4,938.8
+SP,buri,10,938.3199999999999
+MA,acailandia,7,937.79
+MG,gouveia,4,936.96
+RJ,porciuncula,8,936.88
+SP,brodowski,9,935.54
+SE,sao francisco,3,934.9
+MT,campos de julio,6,934.8
+SP,vera cruz,9,934.1700000000001
+MG,poco fundo,8,933.9900000000001
+SC,canelinha,4,933.94
+RS,rosario do sul,14,933.2499999999999
+CE,taua,10,933.13
+PA,concordia do para,3,929.78
+PR,figueira,4,928.78
+GO,bom jesus,8,928.27
+SP,itaju,3,927.8
+SP,chavantes,12,926.5199999999999
+MG,arceburgo,7,924.14
+BA,jeremoabo,6,922.08
+PE,cabrobo,6,921.79
+SP,dourado,8,920.4299999999998
+PR,pinhao,8,920.2800000000001
+SP,holambra ii,5,919.6800000000001
+AL,campo alegre,2,919.1
+RS,arroio do sal,7,918.9699999999999
+RJ,varre-sai,4,918.9
+PR,sertanopolis,4,918.8
+SP,serrana,13,917.9000000000001
+CE,morrinhos,4,917.8
+PE,lajedo,6,916.27
+SC,otacilio costa,5,913.2900000000001
+BA,mairi,2,913.0
+BA,jacaraci,4,911.79
+SP,julio mesquita,2,909.99
+SP,guapiacu,6,906.98
+RS,encruzilhada do sul,8,903.9899999999999
+ES,alfredo chaves,7,902.71
+GO,itaja,3,902.0
+SP,pradopolis,10,900.9999999999999
+RS,candido godoi,1,900.0
+CE,bela cruz,4,899.9
+MG,grao mogol,3,899.8
+RS,balneario pinhal,7,898.5699999999999
+MG,borda da mata,6,897.53
+SP,regente feijo,10,897.01
+PI,cocal,7,896.77
+SP,areiopolis,3,896.49
+GO,crixas,8,893.68
+SC,urussanga,10,893.68
+PB,juru,1,890.0
+MA,barra do corda,7,889.8899999999999
+SP,irapuru,6,889.48
+PB,cabedelo,6,888.9499999999999
+GO,itaguari,1,887.0
+SP,lutecia,1,887.0
+MG,jordania,5,886.25
+SP,icem,9,885.9699999999999
+SP,urania,4,885.72
+SC,treze tilias,11,885.6600000000001
+MG,itamonte,10,883.15
+SP,sao luis do paraitinga,3,882.49
+ES,ecoporanga,8,881.92
+SP,taiuva,5,881.54
+MG,paraopeba,9,880.67
+PE,paudalho,2,878.9
+PR,santa fe,5,877.8
+SC,capivari de baixo,5,876.89
+ES,sao domingos do norte,7,874.4
+RS,rolante,9,874.2499999999999
+MA,coroata,9,873.4799999999999
+PR,palotina,10,872.7600000000001
+PR,sao joao,11,872.0899999999999
+RJ,california da barra,6,871.9699999999999
+MT,matupa,7,871.17
+SC,nova trento,6,870.5999999999999
+MG,monte santo de minas,9,869.28
+BA,macaubas,8,867.4700000000001
+MG,itaobim,6,866.91
+MG,bom jardim de minas,8,866.87
+GO,santo antonio do descoberto,5,866.26
+MG,conceicao da aparecida,5,866.0799999999999
+RJ,conservatoria,4,864.09
+SP,miracatu,5,863.99
+PI,paulistana,3,862.6700000000001
+PA,goianesia do para,3,861.99
+PR,assai,5,861.5699999999999
+SC,sao joao do sul,2,861.0
+BA,barra da estiva,7,860.57
+RS,cacapava do sul,5,859.9899999999999
+CE,quixeramobim,6,859.79
+RN,sao goncalo do amarante,7,859.78
+RS,nao-me-toque,7,859.68
+PR,coronel vivida,11,856.87
+MG,bom sucesso,4,856.6899999999999
+SC,porto belo,9,856.32
+MG,brazopolis,6,856.13
+GO,goianira,8,853.81
+CE,santa quiteria,5,849.6700000000001
+SC,itapoa,9,849.67
+SC,rodeio,7,849.66
+PR,faxinal,9,848.05
+RN,sao miguel,4,846.86
+PR,colonia jordaozinho,2,843.3999999999999
+GO,inaciolandia,3,842.9899999999999
+SP,guara,7,842.8
+PR,quedas do iguacu,8,842.25
+MG,mirai,8,841.81
+MG,tres marias,13,840.44
+MA,lago da pedra,5,840.3699999999999
+MT,barra do bugres,4,840.25
+CE,santana do cariri,3,839.8
+PR,prudentopolis,7,839.09
+MG,serro,2,837.89
+SP,boa esperanca do sul,11,836.9
+MG,alpinopolis,7,836.68
+BA,queimadas,4,834.4499999999999
+SP,capela do alto,3,833.99
+RJ,arrozal,3,833.89
+MG,cachoeira do campo,2,828.99
+MG,formoso,2,828.99
+SE,simao dias,7,828.48
+CE,lavras da mangabeira,2,827.88
+MS,dois irmaos do buriti,3,826.9
+MG,conceicao do rio verde,5,825.89
+RS,campos borges,3,825.89
+PR,cruzeiro do oeste,7,825.39
+SP,joanopolis,6,824.5999999999999
+PR,colonia castrolanda,3,824.03
+TO,dianopolis,7,822.95
+SP,nuporanga,3,821.8
+RN,sao jose de mipibu,3,821.69
+PR,guaira,7,820.4799999999999
+SC,bom jesus,2,819.89
+BA,conde,2,819.0
+SP,angatuba,8,818.75
+RS,chui,5,818.6999999999999
+GO,mambai,2,816.99
+SC,pinhalzinho,9,816.86
+RS,sao marcos,9,816.42
+SP,borborema,8,816.0500000000001
+SP,nazare paulista,7,815.64
+MG,rio manso,5,815.5600000000001
+RS,serafina correa,9,813.66
+AL,sao miguel dos campos,2,813.36
+SP,jacare,8,810.04
+RO,extrema,3,809.9
+SP,murutinga do sul,2,809.0
+BA,itacare,7,808.1899999999999
+PB,bayeux,7,808.05
+PI,bom jesus,3,807.8
+MG,alvinopolis,11,807.06
+GO,mozarlandia,7,806.4
+MG,novo cruzeiro,9,805.78
+MG,guaranesia,9,805.5799999999999
+PR,cambara,9,803.17
+RS,candiota,4,802.6999999999999
+MG,sao goncalo do rio abaixo,6,802.1999999999999
+GO,itapuranga,6,800.88
+GO,santa rita do araguaia,7,800.2499999999999
+BA,canavieiras,6,799.8
+BA,barra do choca,3,799.0
+TO,sandolandia,1,799.0
+PR,cidade gaucha,5,798.39
+RS,tapes,6,797.3499999999999
+BA,arataca,1,795.0
+MG,pecanha,4,794.8
+SC,alfredo wagner,2,794.8
+SP,igarapava,7,791.0899999999999
+PI,regeneracao,6,790.97
+ES,itarana,3,789.37
+CE,sao benedito,4,789.1899999999999
+MG,candeias,9,788.3899999999999
+GO,campos belos,7,788.07
+RS,julio de castilhos,10,787.5399999999998
+SP,echapora,2,787.47
+PR,mallet,6,786.65
+SP,jacupiranga,5,785.8
+SC,laurentino,5,782.41
+MT,campo verde,10,781.3799999999999
+SC,sao lourenco do oeste,9,781.3799999999999
+PR,mambore,8,780.24
+MG,datas,1,780.0
+RN,santana do serido,2,779.6999999999999
+SP,vargem grande do sul,12,778.6999999999999
+MA,icatu,1,778.0
+MA,alto parnaiba,5,777.79
+MG,tarumirim,4,775.49
+RJ,trajano de moraes,8,775.18
+RS,tres coroas,6,774.37
+RS,portao,10,772.1499999999999
+SP,piquete,9,771.09
+SP,paraiso,5,770.78
+PE,aguas belas,6,769.87
+MG,jaboticatubas,1,767.3
+SP,guaicara,8,767.2299999999999
+BA,cansancao,7,766.9599999999999
+PR,salto do lontra,4,766.49
+MA,paco do lumiar,7,766.38
+MG,lima duarte,6,764.88
+SP,igarata,5,764.0899999999999
+MG,sao pedro dos ferros,4,763.79
+SP,santa branca,9,763.76
+PE,moreno,5,763.5
+PI,amarante,1,760.0
+GO,guapo,6,757.89
+SP,avanhandava,7,757.68
+MG,carbonita,4,755.87
+PR,carlopolis,6,755.4
+MT,chapada dos guimaraes,4,754.8
+GO,planaltina,10,754.24
+BA,trancoso,6,754.2
+MG,arinos,8,752.0699999999999
+MS,amambai,6,751.98
+MT,alto taquari,3,750.88
+MG,matozinhos,12,750.65
+SC,ilhota,4,749.1400000000001
+CE,varjota,4,748.97
+BA,tucano,8,748.6899999999999
+BA,sao felipe,2,747.9
+PE,lagoa do carro,2,746.77
+RS,getulio vargas,8,746.61
+MG,santa rita de caldas,6,746.28
+MG,dores do indaia,7,744.5699999999999
+CE,quixere,2,744.3
+MG,pedralva,3,743.97
+GO,sao joao d'alianca,3,743.53
+PR,nova londrina,9,743.53
+PA,santa isabel do para,6,741.77
+PR,imbituva,8,740.67
+RJ,santa isabel do rio preto,1,739.9
+SP,ibira,6,739.8299999999999
+MG,resplendor,10,739.06
+MG,virgem da lapa,3,737.9
+PR,porecatu,9,735.42
+MG,sao goncalo do para,3,734.9
+BA,itajuipe,3,734.4899999999999
+PR,corbelia,3,733.8
+SP,pedro de toledo,8,733.2199999999999
+RJ,vila muriqui,7,731.76
+TO,tocantinopolis,7,731.65
+CE,solonopole,2,729.89
+PR,floresta,5,729.79
+SP,cafelandia,8,729.1999999999999
+RS,barros cassal,3,729.0
+SP,cananeia,8,727.6600000000001
+MG,bicas,7,727.65
+SP,ribeirao bonito,7,727.29
+ES,joao neiva,8,724.93
+SP,sabino,3,723.0
+SP,cabreuva,6,720.6
+MT,colniza,3,718.97
+GO,piranhas,4,718.79
+BA,boninal,2,717.6999999999999
+RS,cerro largo,7,712.87
+MS,alcinopolis,6,711.1600000000001
+SC,vargem bonita,5,710.5899999999999
+MA,sao mateus do maranhao,3,710.1999999999999
+SP,juquia,9,710.0799999999999
+GO,santa cruz de goias,2,709.0
+MA,arari,2,708.8
+BA,urandi,2,707.94
+SP,taguai,10,707.34
+SP,potirendaba,8,707.3199999999999
+MA,sao bernardo,3,706.79
+RO,espigao do oeste,6,706.68
+PR,santa cruz de monte castelo,4,706.22
+GO,cidade ocidental,8,705.38
+BA,ubaira,6,704.79
+RS,estacao,5,704.1
+BA,maracas,5,703.64
+TO,lagoa da confusao,5,699.99
+ES,bom jesus do norte,4,699.89
+RS,pejucara,4,699.65
+MA,matoes do norte,2,698.9
+PR,marmeleiro,7,698.4399999999999
+BA,ipiau,7,697.27
+RJ,carapebus,5,696.97
+CE,guaiuba,2,695.0
+MG,conceicao do para,3,694.99
+RS,pedro osorio,3,692.4499999999999
+BA,morro de sao paulo,1,691.96
+BA,andorinha,5,691.1
+SC,catanduvas,6,690.79
+MG,divisa nova,1,689.9
+MA,cantanhede,1,689.0
+SC,guabiruba,5,688.78
+MA,ze doca,5,688.6
+RS,rio pardo,5,687.88
+ES,mimoso do sul,9,687.37
+SP,santa albertina,7,686.39
+PR,terra boa,4,683.79
+MG,jaiba,6,683.49
+TO,araguatins,5,681.98
+MG,tocantins,6,681.3799999999999
+SP,bilac,7,680.62
+MG,rio paranaiba,9,680.27
+SC,abelardo luz,6,679.6999999999999
+PB,cuite,3,678.89
+PR,peabiru,4,675.39
+SC,rio do campo,4,674.95
+SP,taquarivai,3,674.89
+SC,sao ludgero,3,673.32
+MG,brasilia de minas,9,671.7399999999999
+RO,alta floresta d'oeste,3,669.89
+SC,papanduva,8,669.41
+SP,catigua,6,668.57
+MS,mundo novo,3,667.99
+SC,palmitos,5,667.9
+PE,pesqueira,9,667.7900000000001
+GO,iaciara,3,666.99
+RN,itau,2,666.8
+MG,muzambinho,9,665.8
+MG,caetanopolis,8,664.5699999999999
+CE,jaguaribe,5,663.98
+BA,ruy barbosa,7,662.96
+PA,garrafao do norte,3,662.89
+MG,piedade de caratinga,7,662.0699999999999
+GO,anicuns,8,661.9300000000001
+RO,jaru,6,660.5899999999999
+BA,medeiros neto,7,660.24
+MG,campina verde,10,659.4799999999999
+PE,tracunhaem,1,659.0
+MG,morada nova de minas,3,658.89
+MG,marilac,1,657.8
+RS,cidreira,5,656.1199999999999
+BA,livramento de nossa senhora,5,655.54
+MG,jequeri,1,655.0
+BA,coribe,8,654.97
+PE,belem do sao francisco,2,654.5
+SC,presidente getulio,6,654.1800000000001
+BA,itirucu,3,653.28
+MA,grajau,5,652.79
+PR,guaraci,2,651.9
+MG,baldim,2,650.99
+MA,santa helena,3,649.7
+MA,maioba,2,648.89
+CE,acopiara,7,647.67
+MG,lagoa formosa,7,647.5699999999999
+RS,tres cachoeiras,7,646.27
+SC,cunha pora,5,645.42
+CE,caninde,6,645.38
+PR,terra rica,7,644.67
+MG,frei inocencio,5,644.29
+MG,carmo de minas,3,643.96
+SP,cajuru,9,643.76
+MA,esperantinopolis,3,640.61
+SP,salto grande,1,640.0
+SP,maristela,4,639.3199999999999
+PI,urucui,4,638.97
+MG,jequitiba,2,636.9
+TO,miranorte,2,635.9
+PR,itaperucu,4,635.84
+SP,nova europa,8,634.4399999999999
+BA,madre de deus,7,633.3199999999999
+RN,jucurutu,4,632.98
+MG,conceicao dos ouros,4,632.78
+MS,juti,4,631.79
+PR,manoel ribas,4,631.65
+SP,sao bento do sapucai,7,630.54
+MA,cururupu,3,629.26
+PE,iati,3,628.99
+PR,santa helena,9,628.15
+ES,barra de sao francisco,9,627.56
+RS,morro reuter,3,627.34
+SC,palmeira,3,626.9
+MA,viana,5,622.97
+CE,alto santo,3,622.89
+CE,barro,4,621.89
+MS,camapua,6,621.29
+MG,belo oriente,5,620.39
+MG,monte azul,5,619.9
+PR,perola d'oeste,2,619.9
+BA,itororo,2,619.2
+RS,nova hartz,3,618.88
+SE,sao cristovao,7,618.6899999999999
+MG,mario campos,3,618.64
+BA,ribeira do pombal,8,618.1899999999999
+SP,bofete,5,617.59
+MA,maracacume,4,617.18
+SP,aracariguama,8,616.88
+BA,miguel calmon,5,616.64
+MG,virginopolis,7,614.6399999999999
+MT,jauru,5,613.79
+GO,firminopolis,7,613.4899999999999
+MS,bataguassu,5,613.0
+MA,joao lisboa,5,612.89
+MG,nepomuceno,9,610.9399999999999
+PR,ivai,2,610.7700000000001
+GO,jaragua,7,610.6700000000001
+SE,graccho cardoso,1,610.0
+RS,santo cristo,7,609.45
+PA,breves,1,609.0
+SC,anitapolis,2,608.99
+SP,colina,9,608.6800000000001
+GO,bela vista de goias,7,608.66
+MG,juatuba,4,607.9
+PE,goiana,9,606.93
+SP,lindoia,9,606.03
+RJ,avelar,4,606.0
+SP,lagoinha,3,605.98
+CE,guaraciaba do norte,4,605.15
+PE,jupi,2,604.9
+BA,conceicao da feira,2,603.99
+MG,perdoes,9,603.8799999999999
+RJ,comendador levy gasparian,7,603.6899999999999
+PR,capanema,9,602.5899999999999
+MG,itambacuri,6,601.77
+PR,pirai do sul,6,601.29
+PI,matias olimpio,1,600.0
+SP,lavrinhas,1,599.9
+PI,canto do buriti,1,599.5
+MG,campanha,7,598.79
+PR,vere,3,598.39
+MG,rio pardo de minas,5,597.6899999999999
+SC,pouso redondo,3,597.29
+SP,nhandeara,7,595.26
+RO,nova mamore,2,594.9
+BA,arraial d'ajuda,7,594.42
+RS,lavras do sul,3,593.8
+BA,sobradinho,5,592.6899999999999
+SP,fernando prestes,6,591.48
+SC,petrolandia,5,589.85
+SP,paulo de faria,5,588.5799999999999
+BA,coronel joao sa,3,587.99
+SC,passo de torres,7,587.99
+PR,morretes,3,587.98
+MG,lagoa dourada,5,586.78
+CE,senador pompeu,4,585.94
+MA,buriticupu,4,585.78
+PE,custodia,5,584.88
+RJ,raposo,3,584.7
+SC,seara,5,582.87
+SP,morungaba,7,582.6899999999999
+SP,uchoa,3,582.64
+CE,marco,3,582.6
+SP,bananal,5,582.25
+PR,ubirata,7,582.18
+SE,capela,3,580.9399999999999
+SP,santa cruz das palmeiras,9,580.5899999999999
+RS,vera cruz,4,579.98
+PB,sao bento,3,579.89
+MG,medina,6,579.1899999999999
+PI,sao jose do divino,1,579.0
+PE,jaqueira,3,578.99
+MG,santa cruz de minas,5,578.89
+AL,tanque d'arca,2,578.0
+RS,anta gorda,4,577.7
+RS,horizontina,7,576.54
+PR,nova aurora,3,575.89
+MG,aguas vermelhas,3,574.58
+RN,macaiba,5,574.44
+RS,candelaria,4,573.39
+PE,sirinhaem,5,571.88
+MT,nova mutum,5,571.38
+MG,sapucai-mirim,4,569.79
+RS,sao jeronimo,7,569.75
+SP,guaranta,5,569.29
+MA,sao bento,2,569.0
+RJ,ipiabas,4,568.87
+RS,soledade,5,568.79
+MG,alfredo vasconcelos,3,567.99
+PE,timbauba,7,567.6700000000001
+RJ,silva jardim,4,567.5899999999999
+AL,barra de santo antonio,2,567.0
+PA,hidreletrica tucurui,3,564.78
+RS,porto xavier,5,564.46
+MG,padre carvalho,1,563.0
+AL,rio largo,6,562.71
+PR,terra roxa,3,561.0699999999999
+PR,paulo frontin,5,560.9
+SC,campo ere,7,560.5999999999999
+SP,paranapanema,11,560.4499999999999
+ES,marechal floriano,5,559.64
+PB,desterro,1,559.0
+SE,nossa senhora das dores,1,559.0
+CE,paraipaba,5,558.97
+CE,itaitinga,3,558.9
+RJ,rio das flores,6,558.68
+RS,irai,2,557.89
+RS,sao valentim,3,557.89
+BA,morro do chapeu,7,557.5699999999999
+MG,ibiai,3,556.89
+GO,parauna,4,556.88
+PR,jesuitas,4,556.5500000000001
+SP,rafard,5,556.4000000000001
+GO,castelandia,5,554.98
+RS,antonio prado,5,554.2
+RS,barra do ribeiro,5,553.78
+PI,oeiras,6,553.4399999999999
+MA,itapecuru mirim,4,552.97
+BA,rio do pires,4,552.8
+SP,rifaina,2,552.8
+CE,paracuru,4,550.89
+BA,uibai,4,549.98
+RJ,sapucaia,4,548.75
+MT,nova bandeirantes,4,548.51
+RS,sao jose do norte,7,548.5
+BA,capim grosso,5,547.89
+SP,apiai,6,547.5699999999999
+PE,surubim,5,546.87
+GO,orizona,6,546.8100000000001
+PR,teixeira soares,1,545.69
+RS,sao sepe,6,544.35
+MG,jeceaba,6,544.23
+SP,cristais paulista,4,543.78
+RS,pinheiro machado,5,542.89
+RS,roque gonzales,5,542.88
+SP,orindiuva,5,541.78
+SP,guaracai,5,541.49
+RJ,sao sebastiao do paraiba,1,540.0
+MT,pedra preta,4,539.89
+RS,catuipe,4,539.8
+RS,campo novo,2,539.79
+SP,sales oliveira,6,538.15
+PI,piripiri,7,537.28
+MG,rio novo,4,536.79
+BA,iguai,2,535.99
+RS,cristal,3,533.0
+MG,francisco sa,3,532.8
+PR,pitanga,3,532.7
+ES,rio novo do sul,6,531.68
+SP,ariranha,5,531.49
+BA,posto da mata,4,530.98
+BA,cacule,3,529.78
+GO,vianopolis,3,529.6700000000001
+BA,tanhacu,4,528.78
+MS,sao gabriel do oeste,7,526.7199999999999
+MG,canapolis,5,525.8
+PR,iguaracu,2,525.6999999999999
+PA,curuca,3,524.7
+PE,ilha de itamaraca,4,524.4399999999999
+BA,euclides da cunha,5,524.1800000000001
+MG,guimarania,4,523.9
+MA,fortuna,3,523.89
+RN,santa cruz,4,522.74
+RS,sao francisco de paula,5,520.79
+CE,horizonte,5,519.99
+AL,mar vermelho,2,519.98
+PR,campina da lagoa,2,519.7
+SP,bady bassitt,6,517.8
+MT,araputanga,4,517.45
+BA,ubaitaba,4,517.23
+PE,gloria do goita,2,516.99
+PR,ivaipora,7,516.75
+BA,santa cruz cabralia,5,515.88
+PE,arcoverde,5,515.8
+PR,bela vista do paraiso,3,515.49
+MG,lajinha,3,515.0699999999999
+MG,rio acima,8,513.66
+MG,rio piracicaba,4,512.75
+PE,limoeiro,7,511.5899999999999
+SP,analandia,4,511.03
+PR,xambre,2,511.0
+MG,tiradentes,4,510.86
+TO,colinas do tocantins,3,510.5
+SC,ipora do oeste,6,509.85
+ES,conceicao do castelo,5,507.83
+MT,denise,2,507.0
+SP,valparaiso,8,506.92
+MG,pote,3,506.9
+SC,santa cecilia,4,505.79
+RJ,tangua,6,504.88
+SP,eldorado,5,504.77
+BA,milagres,2,502.53999999999996
+MG,guarara,2,501.99
+MA,urbano santos,5,501.78999999999996
+SC,sao carlos,5,500.38
+RJ,cardoso moreira,6,500.02
+BA,jiquirica,1,499.99
+SC,vargeao,1,499.9
+SP,palestina,10,499.54999999999995
+MG,sao tiago,5,499.27
+RS,jaquirana,1,499.0
+PR,lobato,3,498.53999999999996
+PR,barbosa ferraz,3,497.9
+CE,aracoiaba,3,497.79999999999995
+MG,mateus leme,8,497.38
+SC,maravilha,9,497.17
+BA,potiragua,7,495.97
+BA,ipupiara,1,495.0
+PR,altonia,3,494.9
+SP,general salgado,6,493.5899999999999
+PR,florestopolis,3,492.69999999999993
+PR,ribeirao claro,5,492.68999999999994
+MG,matipo,4,491.19000000000005
+GO,nova aurora,1,490.0
+MG,caldas,5,489.7
+RJ,sao sebastiao do alto,4,488.98
+PR,senges,5,487.39000000000004
+SC,sao jose do cedro,5,486.59000000000003
+PE,barra de guabiraba,2,486.4
+MG,pirapetinga,7,486.39000000000004
+ES,muqui,4,485.4799999999999
+SE,barra dos coqueiros,3,484.82
+RJ,quatis,5,483.69
+MG,teixeiras,6,483.58
+PA,carajas,4,483.22
+RS,tenente portela,3,482.79
+MA,pindare mirim,3,481.9
+MG,carai,6,481.87
+PA,breu branco,3,481.74
+MG,pedrinopolis,3,481.00999999999993
+PE,feira nova,5,480.78
+MA,pio xii,1,479.99
+CE,penaforte,2,479.89
+SP,guaraci,2,479.79999999999995
+SP,itapirapua paulista,2,479.79999999999995
+BA,cachoeira,4,479.79
+BA,itarantim,3,478.97
+MG,alto caparao,2,478.9
+RJ,sao jose de uba,3,478.89
+AL,colonia leopoldina,2,477.98
+CE,carius,3,477.88
+PE,amaraji,2,476.89
+PA,capanema,3,475.9799999999999
+PB,paulista,1,475.6
+PR,paula freitas,1,474.9
+MG,sao joao do manteninha,3,474.89
+GO,edeia,4,472.9
+SP,itobi,7,472.68
+RN,santo antonio,1,471.8
+AL,belem,2,469.99
+SC,rio fortuna,3,469.39
+SP,presidente bernardes,5,466.86
+GO,alexania,5,466.66999999999996
+MS,bela vista,3,466.38
+SP,severinia,5,466.13
+RO,rolim de moura,7,465.04999999999995
+PI,sao miguel do tapuio,2,465.0
+RN,nova cruz,3,462.88
+PR,rio bonito do iguacu,4,462.79999999999995
+PR,areia branca dos assis,3,462.54
+MG,santa maria de itabira,4,462.3
+MG,sao joao da ponte,1,461.84
+CE,granja,5,460.68
+RS,nova petropolis,8,459.89
+GO,itapirapua,2,459.79999999999995
+MG,carmo da mata,6,459.70000000000005
+SP,tupi paulista,6,459.40999999999997
+MG,tumiritinga,1,459.0
+SP,magda,2,458.99
+MG,cabo verde,3,458.78999999999996
+SP,cedral,6,458.34000000000003
+MG,campos gerais,4,457.15999999999997
+CE,trairi,2,457.0
+MG,congonhal,4,455.84000000000003
+RN,acu,2,455.59000000000003
+MG,santa maria do suacui,2,454.9
+PE,floresta,6,454.58000000000004
+MG,cachoeira de minas,6,454.5
+RS,entre-ijuis,3,454.5
+MG,caputira,2,454.28
+CE,icapui,5,454.25
+CE,caririacu,2,454.0
+MG,conquista,6,453.88
+RS,sananduva,6,453.77
+SP,ribeirao branco,2,452.99
+SC,praia grande,4,452.74
+RS,dom feliciano,5,452.04999999999995
+BA,fatima,2,451.9
+GO,cachoeira alta,6,451.76
+GO,rianapolis,4,451.68
+PA,vila dos cabanos,4,451.23
+SC,sao martinho,2,451.0
+CE,boa viagem,3,450.99
+MA,tutoia,2,449.89
+BA,pintadas,2,449.79999999999995
+MT,dom aquino,3,449.79999999999995
+RJ,engenheiro paulo de frontin,6,449.12
+MG,itueta,2,448.89
+BA,mutuipe,4,448.78999999999996
+CE,baturite,3,447.97
+SE,poco verde,4,447.79999999999995
+RN,jardim do serido,3,445.9
+PE,sao jose do egito,4,444.70000000000005
+SP,quadra,3,443.9
+GO,bonfinopolis,2,441.87
+SP,areias,3,441.86
+PR,cruz machado,3,441.77
+MG,limeira do oeste,2,441.69999999999993
+PB,solanea,1,440.0
+PB,rio tinto,2,439.9
+BA,una,4,437.88
+SP,dobrada,2,437.5
+RO,ouro preto do oeste,4,437.49
+MG,inhapim,7,436.35
+RS,palmares do sul,5,435.77
+SC,corupa,4,434.65
+ES,apiaca,6,434.28
+MG,minas novas,4,433.77000000000004
+PR,bituruna,5,433.38
+AL,pindoba,2,432.0
+PR,cambira,2,432.0
+PR,vera cruz do oeste,3,431.56000000000006
+PR,kalore,2,429.99
+RS,boa vista do cadeado,1,429.98
+PR,araruna,4,429.97
+RS,montauri,2,429.89
+MG,ipiacu,3,429.88
+MA,carolina,2,429.79999999999995
+BA,arembepe,2,429.69999999999993
+DF,taguatinga,4,429.1
+PE,serrita,2,428.9
+RS,nova palma,2,428.9
+MG,cachoeira de pajeu,3,428.79999999999995
+MS,bodoquena,2,428.0
+SC,dionisio cerqueira,3,428.0
+PE,sao joao,1,427.0
+SP,ibirarema,5,426.88
+MA,pinheiro,4,426.79999999999995
+PR,santa isabel do ivai,3,425.9
+BA,ibicarai,5,424.88
+MA,alcantara,1,424.8
+PR,sao pedro do ivai,3,424.74
+SC,ponte serrada,3,423.9
+BA,itabela,4,423.89
+MG,gameleiras,3,423.89
+MG,luminarias,3,423.79999999999995
+ES,mantenopolis,4,423.78999999999996
+MG,sao geraldo,4,423.78
+SP,roseira,5,423.68
+SC,nova veneza,3,422.89
+SP,torrinha,6,422.6700000000001
+PI,castelo do piaui,2,422.6
+SP,pauliceia,2,421.27
+SP,pedrinhas paulista,4,420.86999999999995
+MG,maravilhas,4,420.81
+CE,sao goncalo do amarante,5,420.77
+MG,mato verde,3,420.43
+SE,pinhao,1,420.0
+BA,nazare,3,419.84000000000003
+SE,poco redondo,1,419.8
+GO,sanclerlandia,4,419.78999999999996
+MT,cocalinho,4,418.87
+SC,salto veloso,4,418.79999999999995
+MG,cristalia,3,418.7
+PR,rio branco do sul,6,418.56999999999994
+MT,alto boa vista,5,418.0
+BA,gandu,4,417.7
+PE,caraiba,2,416.89
+BA,baianopolis,2,416.3
+MG,pedra azul,5,416.12
+MG,palma,4,415.89
+PE,jatoba,3,415.3
+MG,martinho campos,2,415.2
+MG,bandeira do sul,2,414.9
+MG,irai de minas,2,414.89
+PI,esperantina,4,414.66
+RJ,travessao,4,414.09000000000003
+ES,arace,4,413.4
+MG,presidente olegario,6,412.91
+PE,santa maria da boa vista,2,412.08
+PR,alto piquiri,1,412.0
+PR,astorga,7,411.77000000000004
+ES,dores do rio preto,4,411.76
+RS,sao jose do ouro,5,411.38000000000005
+PI,bertolinia,1,411.0
+PE,brejo da madre de deus,4,410.79999999999995
+BA,lagoa real,1,410.0
+MT,porto alegre do norte,1,410.0
+AC,senador guiomard,2,409.98
+BA,jucurucu,2,409.98
+RS,aurea,2,409.5
+MG,rodeiro,3,409.4
+SC,mondai,2,409.0
+SP,narandiba,2,408.97999999999996
+SP,santa cruz da conceicao,4,408.9
+MT,terra nova do norte,3,408.8
+RN,portalegre,2,408.8
+MG,martins soares,6,408.78999999999996
+PR,japura,5,408.49999999999994
+PA,bom jesus do tocantins,3,407.9
+SP,joao ramalho,3,407.89
+PR,capitao leonidas marques,5,407.78
+BA,paramirim,5,407.67999999999995
+ES,itaipava,4,406.84000000000003
+MG,santo antonio do jacinto,7,406.5899999999999
+SP,silveiras,3,406.50000000000006
+RJ,glicerio,2,405.99
+PA,capitao poco,3,405.38
+GO,pontalina,2,405.0
+BA,rodelas,3,404.9
+ES,itaoca,2,404.9
+RS,sao paulo das missoes,2,404.87
+SP,panorama,5,404.39
+PA,tucuma,3,404.25
+RJ,werneck,2,403.89
+MG,jacui,4,403.74
+RO,nova brasilandia d'oeste,2,402.79999999999995
+SC,lontras,3,402.5
+MG,bom repouso,4,402.28999999999996
+PR,general carneiro,5,401.48
+SP,brauna,5,400.78999999999996
+PE,ipubi,3,400.47
+BA,sao sebastiao do passe,5,399.89
+RS,mata,1,399.85
+RO,sao miguel do guapore,4,399.44
+BA,ibitira,1,399.0
+PA,itupiranga,1,399.0
+SP,embauba,1,399.0
+RN,sao miguel do gostoso,2,398.9
+PR,nova santa rosa,4,398.88
+SP,riolandia,3,398.79999999999995
+BA,ituacu,3,398.49999999999994
+SP,clementina,4,397.53999999999996
+RO,machadinho d'oeste,3,396.98
+BA,candido sales,3,396.78999999999996
+SP,elias fausto,5,396.40000000000003
+RO,seringueiras,2,395.99
+RS,erval grande,2,395.9
+MA,capinzal do norte,2,395.0
+BA,uaua,3,393.98
+RS,santo antonio das missoes,4,393.89
+MT,guaranta do norte,5,393.87
+SC,balneario barra do sul,4,393.29999999999995
+SC,balneario rincao,3,393.0
+MG,piedade dos gerais,3,392.88
+PA,cameta,4,392.79999999999995
+PA,santana do araguaia,2,392.79999999999995
+CE,jardim,2,392.65
+MG,dom silverio,4,392.24
+MG,chapada gaucha,4,391.68999999999994
+PR,diamante do norte,5,391.25
+PR,carambei,3,390.8
+BA,iraquara,5,390.79999999999995
+CE,amanari,1,390.0
+SC,governador celso ramos,3,389.97
+PR,alto parana,2,389.9
+SP,tabatinga,5,389.69000000000005
+MG,confins,1,389.0
+CE,ipaporanga,2,388.9
+MG,sao felix de minas,1,388.9
+PB,pitimbu,1,388.9
+SP,santa lucia,3,388.89
+MG,ibiraci,3,388.8
+MG,sao romao,5,388.49
+GO,agua limpa,1,388.0
+BA,piritiba,5,387.79
+PR,florai,2,387.39
+RS,nova bassano,4,387.24
+MG,capitolio,5,386.89
+MT,diamantino,7,386.49
+BA,rio real,3,386.0
+PR,guaraniacu,5,385.97
+GO,campos verdes,1,385.6
+AP,oiapoque,1,385.0
+GO,vicentinopolis,2,384.79999999999995
+MG,munhoz,4,384.6700000000001
+MT,reserva do cabacal,2,383.9
+PR,rio azul,5,383.70000000000005
+MG,iapu,4,383.15
+SC,ibiam,4,382.99
+SE,propria,3,382.89
+PR,ceu azul,7,382.56
+RJ,rio claro,3,380.98
+MS,nova alvorada do sul,3,380.85
+MG,juruaia,6,380.78000000000003
+MG,virgolandia,2,380.0
+SP,irape,2,379.98
+AL,anadia,2,379.89
+CE,ipu,4,379.88
+SC,balneario arroio do silva,4,379.88
+BA,bonito,2,378.8
+MG,manga,3,378.79999999999995
+RS,tupancireta,4,378.77000000000004
+AL,mata grande,2,378.65000000000003
+MT,juara,5,378.49
+MG,cruzilia,4,377.9
+RN,apodi,3,377.89
+SP,sud mennucci,5,377.87
+SP,colombia,5,377.72
+GO,joviania,5,376.97
+MG,santo antonio do amparo,4,376.72
+MA,cidelandia,1,375.96
+RS,tucunduva,3,374.99
+PE,passira,1,374.98
+MG,chapada do norte,2,373.9
+SP,adolfo,5,373.79999999999995
+MG,campos altos,5,373.67999999999995
+ES,itapemirim,4,372.7
+MG,mendes pimentel,5,372.69000000000005
+BA,amelia rodrigues,3,372.39
+SP,valentim gentil,3,372.03000000000003
+RS,cambara do sul,1,372.0
+SC,aurora,2,371.9
+BA,caldas do jorro,1,370.0
+CE,aquiraz,1,370.0
+TO,bandeirantes do tocantins,2,369.98
+GO,indiara,4,369.91
+BA,antonio cardoso,2,369.89
+BA,remanso,5,369.69000000000005
+CE,altaneira,2,369.6
+MG,pingo-d'agua,1,369.48
+PE,inaja,2,369.4
+PR,centenario do sul,4,369.13
+PR,quitandinha,2,368.9
+SP,pindorama,2,368.9
+AL,paulo jacinto,2,368.89
+BA,itambe,3,368.6
+TO,conceicao do tocantins,3,367.97
+CE,aurora,3,367.69
+MG,santa rita de minas,3,367.67
+MG,francisco badaro,3,367.46
+PE,canhotinho,2,367.0
+ES,agua doce do norte,4,365.48
+MG,guidoval,2,364.9
+PR,santa tereza do oeste,3,364.9
+SC,rio do oeste,3,364.89
+RJ,santanesia,4,364.5
+MG,itau de minas,5,364.45
+RN,acari,1,364.0
+PR,japira,3,363.79
+ES,pedro canario,5,363.78999999999996
+MG,itinga,3,363.5
+RS,maximiliano de almeida,3,363.49
+MG,madre de deus de minas,3,362.96000000000004
+MG,santa margarida,2,362.9
+PE,camocim de sao felix,2,362.9
+MG,piedade do rio grande,3,362.78
+PR,maripa,3,361.97
+MA,barreirinhas,4,361.42
+PR,reboucas,6,361.27000000000004
+AL,junqueiro,2,360.89
+PR,candido de abreu,4,360.8
+BA,ponto novo,1,360.0
+RO,alvorada d'oeste,1,359.98
+MG,sao joao batista do gloria,3,359.6
+CE,chorozinho,1,359.0
+MG,abadia dos dourados,3,358.9
+MG,taquaracu de minas,2,358.0
+SP,alvaro de carvalho,2,358.0
+PE,afranio,2,357.9
+SP,ribeirao do sul,3,357.9
+MT,peixoto de azevedo,4,357.7
+BA,morpara,2,357.12
+MG,goncalves,3,356.9
+SP,indiapora,3,356.67
+SP,sales,5,356.52
+BA,caravelas,3,356.4
+PR,tapejara,2,355.9
+TO,taguatinga,3,355.79
+SC,tangara,1,354.9
+RS,jari,4,354.8
+RS,redentora,3,354.59000000000003
+SP,florida paulista,4,353.79
+PR,planalto,4,353.69999999999993
+SP,quintana,4,353.0
+CE,sucesso,3,352.9
+PA,rio maria,3,352.88
+ES,fundao,4,352.8
+GO,caiaponia,4,352.78
+PR,sao jorge do ivai,1,352.52
+MG,montalvania,3,352.2
+RS,capela de santana,2,352.0
+SP,itapura,6,351.87
+MG,serra dos aimores,5,351.82
+SP,tres fronteiras,5,350.39
+BA,ibipitanga,2,349.98
+AL,marechal deodoro,1,349.9
+AL,paripueira,1,349.9
+MA,bequimao,1,349.9
+RS,boa vista das missoes,1,349.9
+TO,natividade,1,349.9
+RJ,governador portela,4,349.8
+CE,arneiroz,2,349.6
+MG,sao joao do paraiso,4,349.5
+SP,taciba,2,348.98
+BA,carinhanha,2,348.9
+PR,tomazina,3,348.8
+CE,forquilha,4,348.47
+ES,sao roque do canaa,5,348.0
+PA,augusto correa,3,347.99
+SC,massaranduba,3,347.86
+MG,bandeira,3,347.71
+SP,moncoes,2,346.98
+MA,governador eugenio barros,1,346.32
+MG,serrania,2,345.89
+PR,moreira sales,3,345.67
+GO,ouvidor,1,345.0
+MG,serra azul de minas,2,344.99
+MG,tombos,4,344.79
+CE,aratuba,2,343.9
+SP,indiana,3,343.89
+PA,dom eliseu,5,343.87
+SP,pongai,4,343.8
+SP,timburi,3,343.3
+PE,sertania,4,343.28999999999996
+MG,monte verde,3,343.09999999999997
+SC,ascurra,4,342.6
+PB,imaculada,3,340.89
+MG,cambuquira,5,340.76
+BA,iacu,4,340.70000000000005
+RS,santa clara do sul,2,339.99
+CE,pacuja,1,339.95000000000005
+GO,nova veneza,4,339.95
+CE,apuiares,2,339.89
+MG,itacarambi,3,339.79
+MT,nova lacerda,1,339.74
+RN,carnaubais,2,339.0
+MG,coroaci,2,338.9
+RJ,tocos,2,338.9
+PR,jundiai do sul,3,337.96999999999997
+MG,sao domingos do prata,4,337.89
+SP,nipoa,2,337.8
+SP,jumirim,3,337.6
+RS,arroio grande,3,336.77
+SP,tejupa,3,335.18
+GO,palmeiras de goias,3,334.8
+SP,macedonia,4,334.21000000000004
+CE,milagres,2,334.0
+SP,glicerio,2,333.99
+MA,dom pedro,3,333.77
+AL,satuba,2,333.73
+TO,xambioa,3,333.67999999999995
+PR,santa monica,2,332.88
+SC,guaruja do sul,4,331.44
+PE,cumaru,2,330.99
+PR,pien,4,330.40000000000003
+PB,belem,1,330.0
+RS,constantina,1,330.0
+CE,monsenhor tabosa,3,329.8
+BA,tanque novo,3,329.59
+SP,iacanga,6,329.39000000000004
+SP,jambeiro,4,329.26
+PI,uniao,1,329.0
+RS,hulha negra,1,329.0
+PR,santa terezinha de itaipu,3,328.94
+MT,arenapolis,2,328.85
+MG,sao goncalo do rio preto,3,328.19
+PA,nova ipixuna,1,328.0
+PR,ribeirao do pinhal,5,328.0
+MG,jesuania,5,327.98
+SP,bento de abreu,2,327.98
+SP,lavinia,4,326.8
+RN,pendencias,2,326.5
+RN,goianinha,3,325.29999999999995
+BA,botupora,1,325.0
+BA,pedrao,1,325.0
+BA,serrolandia,2,325.0
+CE,jucas,1,325.0
+MG,vieiras,1,325.0
+RN,montanhas,1,325.0
+MG,tabuleiro,2,324.89
+SP,arapei,2,324.89
+MT,campinapolis,3,324.86
+BA,barra do mendes,3,323.99
+RS,sobradinho,3,323.9
+BA,utinga,3,323.89
+AL,porto calvo,2,323.39
+RS,sao jose do hortencio,2,322.89
+BA,cordeiros,1,322.75
+MG,campestre,3,321.70000000000005
+MA,sucupira do norte,2,319.9
+MT,juruena,3,319.9
+RS,caibate,1,319.9
+AL,igaci,2,319.89
+PR,santa izabel do oeste,2,319.89
+GO,fazenda nova,4,319.79
+MG,carmo da cachoeira,4,319.44
+SP,palmeira d'oeste,5,319.18
+PI,eliseu martins,3,318.98
+AP,laranjal do jari,2,318.8
+PR,joaquim tavora,3,317.98
+SC,ita,3,317.89
+MG,rio casca,5,317.42999999999995
+ES,sooretama,5,317.35999999999996
+BA,serra do ramalho,4,317.09
+MG,sabinopolis,5,317.08000000000004
+MG,dona euzebia,2,316.89
+PE,ribeirao,4,316.4
+MG,piranga,4,316.19
+ES,iconha,5,315.74
+MA,bacuri,3,315.41999999999996
+SC,tunapolis,1,315.39
+MA,coelho neto,3,314.9
+TO,sitio novo do tocantins,2,314.9
+MG,belo vale,3,313.8
+MG,conceicao das pedras,4,313.59000000000003
+MA,olho d'agua das cunhas,2,312.99
+SC,rancho queimado,2,312.89
+BA,itatim,3,312.69
+PR,santa mariana,4,311.25
+SP,sao jose da bela vista,3,310.84000000000003
+MG,soledade de minas,5,309.94
+MA,sao pedro da agua branca,1,309.9
+AL,feliz deserto,2,309.89
+MG,sao tomas de aquino,3,309.8
+PE,tuparetama,3,309.79999999999995
+SC,monte carlo,3,309.5
+RS,sertao,3,309.48999999999995
+BA,vereda,2,309.4
+BA,pocoes,2,308.99
+PR,mariluz,2,308.99
+BA,curaca,3,308.9
+SC,nova itaberaba,2,308.89
+PR,reserva,3,308.6
+MG,itanhomi,4,308.55
+MG,volta grande,4,308.38
+SP,ouro verde,3,307.96999999999997
+ES,conceicao da barra,3,306.86999999999995
+GO,mundo novo,2,306.0
+RS,sao martinho,1,305.99
+PE,lagoa do ouro,2,305.9
+RS,imigrante,3,305.9
+MA,estreito,3,305.89
+SC,saudades,4,305.84000000000003
+SC,urubici,3,305.69
+MG,maria da fe,3,305.54999999999995
+RN,ceara-mirim,2,305.46000000000004
+SP,inubia paulista,3,304.98
+PA,bonito,2,304.9
+PA,brasil novo,3,304.9
+SC,anchieta,3,302.70000000000005
+MT,claudia,4,302.68
+SP,oscar bressane,3,301.8
+PA,viseu,1,301.0
+MA,centro novo do maranhao,1,299.99
+PE,pocao,1,299.99
+MT,ribeiraozinho,2,299.98
+RN,almino afonso,1,299.9
+SC,sideropolis,4,299.7
+MG,florestal,3,299.5
+BA,ibicoara,3,299.2
+MG,iguatama,3,299.0
+PR,porto rico,1,299.0
+MG,pains,3,298.33000000000004
+MG,senador cortes,1,298.0
+MT,sao jose do rio claro,2,298.0
+MG,coluna,3,297.88
+RS,pantano grande,3,297.79
+SC,tres barras,5,297.34000000000003
+PI,gilbues,1,296.0
+PE,camutanga,3,295.8
+PR,curiuva,4,295.70000000000005
+PB,bananeiras,5,295.24
+PR,colonia vitoria,5,294.90999999999997
+PE,oroco,3,294.9
+PE,ibimirim,3,294.78999999999996
+PR,angulo,3,294.70000000000005
+MG,carneirinho,3,294.5
+SC,irani,4,294.39
+MG,verissimo,3,294.12
+BA,santa ines,3,293.9
+SP,barra do turvo,3,293.9
+PR,tibagi,4,293.77
+RS,planalto,3,292.99
+MS,ladario,4,292.69
+MT,novo sao joaquim,3,292.6
+SP,cruzalia,3,292.4
+GO,americano do brasil,3,291.49
+PE,itapissuma,3,290.8
+SC,aguas frias,1,290.0
+SP,guariroba,2,289.99
+SC,agua doce,1,289.98
+PR,diamante d'oeste,1,289.9
+RS,vila flores,3,289.89
+CE,maranguape,3,289.87
+SP,dumont,3,289.70000000000005
+SP,iepe,5,289.58000000000004
+BA,taboquinhas,1,289.0
+MA,cajari,1,289.0
+MG,laranjal,1,289.0
+RN,sao jose do campestre,1,289.0
+SE,pirambu,1,289.0
+BA,wanderley,2,288.98
+AC,xapuri,2,288.93
+SP,rechan,2,288.8
+MG,ubaporanga,3,288.78000000000003
+PE,bom jardim,1,287.7
+SP,canitar,2,287.25
+BA,santa teresinha,2,287.0
+RS,cacequi,3,286.99
+MG,sao pedro da uniao,3,286.89
+RS,tupandi,3,285.99
+CE,pereiro,3,285.89
+AM,humaita,4,285.85
+PR,congonhinhas,2,285.70000000000005
+PB,santa luzia,5,285.3
+RS,arroio do tigre,2,285.0
+RO,sao francisco do guapore,2,284.9
+RJ,monnerat,2,284.84000000000003
+PB,coremas,3,284.69
+MG,perdigao,6,284.5
+ES,jeronimo monteiro,2,284.0
+MG,riacho dos machados,3,284.0
+PR,urai,3,283.9
+GO,leopoldo de bulhoes,1,283.02
+MG,porteirinha,5,282.69000000000005
+SC,balneario gaivota,3,282.3
+MG,antonio prado de minas,3,282.0
+MG,abre campo,5,281.68
+SC,ipumirim,5,281.41
+MG,aiuruoca,4,281.09000000000003
+PE,itapetim,2,280.8
+SP,santo expedito,1,280.0
+MA,porto franco,2,279.99
+TO,novo alegre,1,279.99
+BA,coracao de maria,1,279.9
+MG,sao joao do oriente,2,279.9
+SP,americo de campos,1,279.9
+BA,bom jesus da serra,2,279.89
+BA,pilao arcado,4,279.87
+RS,formigueiro,2,279.8
+PR,renascenca,4,279.6
+MG,medeiros,2,279.49
+MS,paranhos,1,279.0
+RO,candeias do jamari,1,279.0
+ES,vargem alta,5,278.89
+RS,ibiaca,2,278.89
+SC,sao jose do cerrito,3,278.89
+SC,ouro,1,278.79
+MG,campanario,2,278.7
+MG,cassia,6,278.29
+MG,sao sebastiao do rio verde,1,278.0
+PB,ibiara,1,278.0
+BA,ibiraja,2,277.95
+GO,doverlandia,2,277.91999999999996
+RS,gaurama,3,277.88
+BA,araci,3,277.87
+BA,sao francisco do conde,3,276.8
+MG,itapeva,5,275.70000000000005
+MG,ribeirao vermelho,2,275.70000000000005
+SP,aguas de sao pedro,2,274.99
+BA,santaluz,3,274.89
+PR,serranopolis do iguacu,2,274.89
+PR,ivate,3,273.98
+GO,pirenopolis,4,273.87
+MS,miranda,4,273.8
+SP,vista alegre do alto,3,272.99
+BA,barra do tarrachil,3,272.9
+MS,itaquirai,2,272.9
+BA,itiuba,4,272.89
+SP,pardinho,1,272.8
+PR,perola,2,272.74
+SC,chapadao do lageado,1,272.70000000000005
+MG,dom vicoso,2,272.3
+RS,palmitinho,5,271.69
+MA,magalhaes de almeida,1,270.9
+TO,cariri do tocantins,2,270.89
+MG,vargem grande do rio pardo,1,270.0
+MG,santana da vargem,4,269.95
+BA,angical,1,269.9
+CE,ipaumirim,1,269.9
+PB,alagoinha,2,269.9
+PR,itambe,1,269.9
+PR,itambaraca,2,269.8
+MG,papagaios,4,269.67
+BA,itamari,3,268.98
+PB,frei martinho,2,268.9
+PI,buriti dos lopes,2,268.9
+PE,vicencia,2,268.0
+RS,monte alverne,1,268.0
+SC,jabora,2,267.9
+PE,pedra,3,267.68
+MG,inimutaba,2,266.7
+ES,alto rio novo,2,266.5
+PR,janiopolis,3,265.97
+MG,cabeceira grande,3,265.89
+MG,setubinha,3,265.89
+GO,maurilandia,4,265.63
+MG,itapagipe,5,265.49
+MG,recreio,3,264.98
+MG,romaria,2,264.9
+RN,sao vicente,2,264.89
+SC,sangao,3,264.78999999999996
+PB,mari,3,264.55
+SC,atalanta,1,263.99
+PE,santa cruz,2,263.9
+PB,itaporanga,2,263.8
+PR,saudade do iguacu,4,263.79
+SC,sao pedro de alcantara,2,263.0
+PR,rondon,2,262.98
+CE,abaiara,2,262.9
+PR,indianopolis,4,262.79
+MT,vera,3,262.78999999999996
+RS,arvorezinha,4,262.5
+RS,nova alvorada,3,261.8
+SC,jacinto machado,4,260.49
+RS,capao do cipo,3,260.0
+AL,uniao dos palmares,1,259.99
+MT,feliz natal,1,259.99
+SP,trabiju,1,259.99
+MG,goiabeira,2,259.98
+MA,paraibano,3,259.91
+PE,santa terezinha,1,259.9
+PR,salto do itarare,1,259.9
+PE,itambe,3,259.88
+ES,mucurici,1,259.8
+PR,borrazopolis,2,259.59000000000003
+RS,nova esperanca do sul,2,259.40000000000003
+PR,altamira do parana,2,259.1
+BA,rio do antonio,2,259.0
+MG,cocais,1,259.0
+PB,soledade,3,258.9
+MT,alto garcas,2,258.8
+RS,dona francisca,2,258.7
+PB,princesa isabel,1,258.0
+PI,jose de freitas,3,257.9
+BA,mucuge,1,256.99
+MS,bataypora,2,256.89
+SC,major vieira,3,256.89
+SC,anita garibaldi,5,256.78
+PR,santo antonio do caiua,1,256.3
+SP,bernardino de campos,4,256.09000000000003
+MS,jardim,3,256.0
+RS,minas do leao,1,256.0
+BA,nova soure,3,255.52
+MG,icarai de minas,2,254.9
+PR,nova fatima,4,254.89
+SC,nova erechim,3,254.79
+RS,restinga seca,3,254.69
+AL,olho d'agua das flores,3,254.48000000000002
+PB,barra de santa rosa,1,254.4
+CE,miraima,2,254.0
+RO,urupa,3,253.57000000000002
+MG,igaratinga,1,253.52
+MG,alterosa,3,252.3
+AL,jequia da praia,2,251.91
+BA,buritirama,2,251.9
+PR,quatigua,5,251.70000000000002
+MG,campo do meio,4,251.69
+TO,formoso do araguaia,4,251.28000000000003
+MG,pouso alto,3,251.0
+SP,pedra bela,2,250.9
+RJ,engenheiro passos,2,250.89000000000001
+SE,caninde de sao francisco,2,250.8
+BA,humildes,1,249.99
+MA,presidente juscelino,1,249.99
+AL,santana do ipanema,1,249.9
+CE,cedro,1,249.9
+MG,divinesia,1,249.9
+SC,armazem,2,249.9
+PE,cortes,2,249.89000000000001
+MA,campestre do maranhao,2,249.89
+RS,glorinha,2,249.8
+SP,potim,2,249.8
+BA,itaguacu da bahia,1,249.7
+SE,brejo grande,1,249.0
+SC,riqueza,3,248.9
+PB,sume,3,248.89000000000001
+SP,sarapui,2,248.88
+MG,santa helena de minas,2,248.34
+PE,buenos aires,2,247.9
+MG,pirauba,3,247.77
+SP,ipigua,2,247.24
+MG,luisburgo,2,246.98000000000002
+BA,sapeacu,2,246.79000000000002
+CE,potengi,2,245.89000000000001
+MT,nova monte verde,3,245.79
+PA,itaituba,3,243.88
+MS,ivinhema,3,243.69000000000003
+ES,irupi,2,242.99
+PR,inacio martins,5,242.99
+PA,moju,4,242.88
+RS,ametista do sul,2,242.8
+MA,santa luzia,2,242.7
+RJ,anta,3,241.88
+PA,porto trombetas,2,241.8
+SP,ocaucu,5,241.6
+MG,carmesia,1,241.1
+MG,santana dos montes,2,241.0
+RO,buritis,2,240.98
+RJ,sao jose do turvo,3,240.70000000000002
+MG,carvalhopolis,3,240.32999999999998
+RN,galinhos,1,240.0
+RS,osvaldo kroeff,1,239.99
+MG,araponga,2,239.9
+MG,santo antonio do grama,2,239.9
+PB,junco do serido,2,239.89
+CE,pentecoste,2,239.8
+MA,candido mendes,1,239.8
+SP,manduri,3,239.62
+AL,sao luis do quitunde,2,239.3
+BA,pau brasil,1,239.2
+SC,paulo lopes,2,238.99
+ES,muniz freire,2,238.9
+GO,sao simao,3,238.70000000000002
+ES,presidente kennedy,2,238.64999999999998
+SC,maracana,2,238.0
+SP,campina do monte alegre,2,237.9
+GO,nazario,2,237.89000000000001
+GO,itapaci,3,237.8
+RN,serra de sao bento,2,236.9
+GO,paranaiguara,3,236.89
+SP,rosana,4,236.60000000000002
+BA,caraibas,1,235.9
+MG,caiana,3,235.9
+MG,jampruca,1,235.9
+PI,piracuruca,2,235.9
+TO,pedro afonso,3,235.89000000000001
+SP,arandu,3,235.60000000000002
+PE,buique,1,235.0
+SE,neopolis,1,235.0
+PE,joaquim nabuco,4,234.87
+MT,porto esperidiao,2,234.8
+BA,presidente tancredo neves,4,234.68
+PR,sao tome,2,234.07
+MG,pimenta,2,233.99
+GO,alto horizonte,2,233.91
+MG,chaveslandia,2,233.79000000000002
+MG,delfinopolis,3,233.59
+RS,parai,3,233.4
+PR,cafeara,2,233.0
+MG,luizlandia do oeste,2,232.99
+RS,ibiraiaras,2,232.98
+MG,cantagalo,2,232.95
+CE,novo oriente,3,231.98000000000002
+SP,santo antonio do jardim,4,231.03
+PE,moreilandia,2,230.9
+PE,flores,1,230.70000000000002
+SP,mendonca,4,230.37
+AL,canapi,1,230.0
+BA,itanhem,1,230.0
+BA,itape,1,230.0
+MG,mamonas,1,230.0
+PE,quipapa,1,230.0
+RN,barauna,1,229.99
+RS,boa vista do burica,1,229.99
+TO,silvanopolis,1,229.99
+CE,iracema,2,229.9
+MG,itamogi,2,229.9
+RJ,portela,1,229.9
+RN,japi,1,229.9
+RN,sao paulo do potengi,2,229.9
+RN,tenente ananias,1,229.9
+MG,bonfim,4,229.84
+SP,espirito santo do turvo,2,229.70000000000002
+SP,sete barras,4,229.69
+RS,ciriaco,1,229.0
+AL,piacabucu,2,228.9
+PE,sao jose do belmonte,2,228.9
+MG,santana do manhuacu,3,228.89000000000001
+PA,benevides,2,228.89000000000001
+PA,sao joao de pirabas,2,228.89
+MG,alpercata,2,228.8
+SE,tomar do geru,2,228.79000000000002
+BA,quijingue,2,228.08999999999997
+RS,boqueirao do leao,2,227.9
+SC,ibicare,2,227.4
+SP,estrela d'oeste,1,227.07
+PA,sao domingos do araguaia,1,227.0
+MT,sao jose dos quatro marcos,2,226.99
+SP,santa mercedes,2,226.99
+BA,rio de contas,3,226.70000000000002
+SP,aparecida de sao manuel,2,226.3
+BA,sao felix do coribe,1,226.0
+SP,luiziania,3,225.49
+MS,corguinho,2,225.41
+ES,rio bananal,4,225.26000000000002
+MG,santo antonio do itambe,3,225.06
+BA,caldeirao grande,2,224.9
+MG,resende costa,3,224.79000000000002
+PB,pocinhos,3,223.8
+PE,mirandiba,3,221.89
+MT,vila rica,3,221.82000000000002
+SE,nossa senhora da gloria,2,221.45000000000002
+MG,santa cruz de salinas,2,220.9
+SC,grao para,3,220.8
+MT,uniao do sul,1,220.7
+PA,placas,2,220.29000000000002
+TO,pequizeiro,1,219.99
+AL,sao jose da laje,2,219.9
+CE,mombaca,1,219.9
+MS,agua clara,2,219.89000000000001
+MG,coronel murta,1,219.8
+MG,merces,4,219.76
+AL,boca da mata,2,219.73000000000002
+CE,uruoca,2,219.70000000000002
+MG,divinolandia de minas,5,219.59
+PB,puxinana,1,219.0
+PE,triunfo,2,219.0
+RJ,laje do muriae,1,219.0
+PE,sao jose da coroa grande,2,218.9
+SP,rubiacea,2,218.8
+BA,lencois,1,218.0
+BA,quixabeira,3,216.94
+SP,gastao vidigal,3,216.88
+RS,condor,4,216.8
+MG,sericita,2,216.32
+SP,mineiros do tiete,3,216.15
+SC,antonio carlos,2,215.8
+PE,rio formoso,2,215.6
+PE,joao alfredo,3,215.49
+RJ,santo eduardo,2,215.0
+RS,progresso,1,215.0
+MT,tabapora,2,214.9
+CE,carnaubal,2,214.89000000000001
+PR,lunardelli,2,214.89
+AL,maravilha,2,214.8
+AL,batalha,3,214.79000000000002
+PR,guamiranga,1,214.0
+PR,mercedes,2,213.9
+MG,rubim,3,213.89000000000001
+SP,queluz,2,213.74
+MG,monte alegre de minas,4,213.68000000000004
+MG,alto rio doce,4,213.42
+SP,ilha comprida,3,212.98000000000002
+SC,irineopolis,4,212.82
+RS,rodeio bonito,2,212.8
+SC,timbe do sul,3,212.79000000000002
+SE,telha,1,212.4
+MG,alto jequitiba,3,211.89
+PR,doutor camargo,1,211.05
+MG,alvarenga,2,211.0
+PI,barras,3,210.88
+SC,meleiro,3,210.8
+RS,vale real,3,210.53
+SP,guapiara,3,210.29
+MG,cristiano otoni,2,210.2
+PE,terra nova,1,209.99
+RS,gramado dos loureiros,1,209.99
+RS,santo expedito do sul,1,209.99
+SE,tobias barreto,2,209.99
+RS,acegua,2,209.9
+RS,morro redondo,1,209.9
+SP,coroados,2,209.9
+PR,lupionopolis,2,209.75
+SP,ribeira,3,209.28
+MG,imbe de minas,2,209.0
+PR,santo antonio do sudoeste,3,208.95
+MG,leandro ferreira,2,208.9
+SC,passos maia,2,208.9
+RS,manoel viana,3,208.79
+MG,cristais,3,208.70000000000002
+SP,santa ernestina,2,208.16
+PR,nova laranjeiras,1,208.1
+AL,igreja nova,2,208.0
+CE,milha,2,207.9
+SP,sao jose do barreiro,3,207.59000000000003
+SP,cabralia paulista,4,207.29000000000002
+MG,descoberto,3,206.98000000000002
+BA,riachao das neves,2,206.89000000000001
+SP,santo antonio da alegria,3,206.79000000000002
+MG,sao sebastiao do maranhao,3,206.79
+MG,frei lagonegro,1,206.74
+BA,nova vicosa,1,205.99
+MA,sao vicente ferrer,1,205.9
+BA,itapitanga,3,205.70000000000002
+PB,agua branca,2,204.99
+CE,catarina,3,204.98000000000002
+MT,carlinda,2,204.9
+PE,tacaratu,2,204.89000000000001
+SC,agronomica,2,204.87
+MG,prados,3,204.79000000000002
+MG,jequitai,2,204.18
+PE,riacho das almas,2,203.9
+MG,sao jose do goiabal,2,202.9
+PE,bodoco,2,202.8
+RS,colorado,3,202.70000000000002
+PR,boa vista da aparecida,4,202.47
+SP,flora rica,1,200.0
+MA,guimaraes,1,199.99
+SP,pinheiros,1,199.99
+BA,monte gordo,1,199.9
+CE,dourado,1,199.9
+GO,cumari,2,199.9
+PB,uirauna,1,199.9
+PR,bom jesus do sul,1,199.9
+PR,nova cantu,2,199.9
+MG,bom jesus do amparo,1,199.89
+RO,colorado do oeste,3,199.88
+MG,guaraciaba,2,199.8
+SP,mirante do paranapanema,3,199.70000000000002
+GO,palminopolis,1,199.0
+MA,alto alegre do pindare,1,199.0
+MG,andrequice,1,199.0
+MG,capitao andrade,1,199.0
+MG,macuco de minas,1,199.0
+MG,morro da garca,1,199.0
+PB,curral de cima,1,199.0
+PE,calcado,1,199.0
+RN,lagoa de velhos,1,199.0
+RS,fontoura xavier,1,199.0
+SC,santa rosa do sul,1,199.0
+SP,galia,1,199.0
+MG,capetinga,2,198.9
+PA,sao sebastiao da boa vista,2,198.9
+PB,fagundes,1,198.9
+PR,tunas do parana,2,198.9
+RN,francisco dantas,1,198.9
+SP,irapua,4,198.8
+SP,zacarias,2,198.8
+SP,mira estrela,1,198.0
+TO,arraias,2,197.9
+CE,ibiapina,3,197.89
+MS,itapora,3,197.88
+RS,novo barreiro,2,197.59
+SE,general maynard,1,197.5
+BA,santana,3,197.3
+BA,serra dourada,2,197.14
+PR,flor da serra do sul,2,197.10000000000002
+GO,diorama,2,196.87
+RS,salto do jacui,4,196.36
+MG,conceicao do formoso,1,195.99
+BA,urucuca,2,195.9
+MG,cachoeira do brumado,1,195.9
+MG,piumhi,3,195.73000000000002
+GO,padre bernardo,4,195.70000000000002
+PR,itaipulandia,6,195.17000000000002
+AC,manoel urbano,1,194.99
+PI,campo alegre do fidalgo,1,194.98
+PR,ipora,2,194.89000000000001
+SC,turvo,4,194.89
+TO,couto de magalhaes,2,194.89
+BA,presidente dutra,3,194.8
+PR,sao joao do ivai,2,193.9
+SP,lourdes,2,193.7
+MA,mata roma,2,193.0
+SP,floreal,2,192.89000000000001
+BA,jaguaquara,2,192.4
+RS,ajuricaba,2,191.9
+BA,planaltino,1,191.8
+MG,diogo de vasconcelos,2,191.62
+MG,divisa alegre,2,190.99
+MG,santana do deserto,1,190.9
+MG,moema,1,189.99
+SP,botelho,1,189.98
+MG,berizal,1,189.9
+MG,ressaquinha,1,189.9
+MS,vicentina,1,189.9
+SC,sao bernardino,1,189.9
+BA,olindina,2,189.89000000000001
+CE,iraucuba,2,189.89000000000001
+CE,tururu,1,189.0
+MT,curvelandia,1,189.0
+RS,santo antonio do planalto,1,189.0
+PA,curralinho,1,188.76
+CE,erere,1,188.0
+PA,ipixuna do para,2,188.0
+PR,wenceslau braz,2,188.0
+MG,bugre,1,187.9
+PR,paraiso do norte,3,187.82000000000002
+RS,ararica,2,187.0
+MG,montezuma,2,186.89000000000001
+SP,alvares florence,2,185.76
+BA,crisopolis,3,185.70000000000002
+MT,jaciara,3,185.70000000000002
+BA,abare,2,185.19
+TO,goianorte,2,184.99
+SP,herculandia,3,184.89000000000001
+MG,santa rita do ibitipoca,2,184.7
+RS,cerro grande do sul,2,184.0
+BA,teofilandia,3,183.88000000000002
+RN,areia branca,3,183.6
+RS,tuparendi,2,183.49
+SC,trombudo central,4,182.89
+PR,cerro azul,4,182.18
+SC,botuvera,2,181.9
+RS,ilopolis,3,181.8
+GO,hidrolina,2,181.47
+SC,santa rosa de lima,3,180.15
+MG,arantina,1,180.0
+PB,sao jose dos cordeiros,1,180.0
+PA,santa barbara do para,1,179.96
+AL,porto de pedras,1,179.9
+BA,saubara,1,179.9
+GO,campinacu,1,179.9
+SE,japoata,1,179.9
+SP,aparecida de monte alto,1,179.9
+SP,alambari,3,179.88
+PI,redencao do gurgueia,1,179.8
+BA,xique-xique,3,179.79000000000002
+SP,engenheiro balduino,1,179.6
+MG,senador amaral,2,179.46
+BA,cipo,1,179.0
+CE,fortim,1,179.0
+MA,pocao de pedras,1,179.0
+PR,palmital,1,179.0
+RS,mato leitao,2,179.0
+RS,salvador do sul,1,179.0
+MA,sambaiba,1,178.9
+MG,fruta de leite,2,178.9
+SC,campo alegre,2,178.9
+SE,umbauba,3,178.9
+PA,oeiras do para,2,178.64999999999998
+SP,santa rita d'oeste,3,178.57000000000002
+PR,paranacity,3,178.15
+MG,sao goncalo do abaete,2,177.99
+RS,roca sales,2,177.9
+BA,conceicao do jacuipe,3,177.89000000000001
+RN,martins,2,177.89000000000001
+RS,sarandi,5,177.39000000000001
+RS,tavares,1,176.99
+MG,guape,1,176.96
+GO,corumbaiba,4,176.8
+SC,rio das antas,2,176.8
+SP,arealva,3,176.69
+SC,xavantina,2,176.02
+MA,bom jesus das selvas,2,175.9
+RS,nonoai,2,175.9
+GO,campo alegre de goias,2,175.89000000000001
+MG,tiros,3,175.89
+MG,chacara,2,175.7
+BA,sao jose da vitoria,2,175.65
+CE,frecheirinha,2,175.09
+BA,palmeiras,2,174.95
+BA,canudos,1,174.9
+ES,celina,2,174.9
+MA,carutapera,2,174.9
+MT,nortelandia,1,174.9
+MG,sao joao da mata,2,174.78
+SC,quilombo,4,174.78
+BA,belo campo,3,174.47
+RN,poco de pedra,1,174.0
+CE,sao luis do curu,2,173.9
+RS,ipe,2,173.9
+SE,macambira,1,173.9
+SP,estrela do norte,3,173.79000000000002
+MG,sao miguel do anta,1,173.59
+MG,pocrane,3,172.99
+MG,bueno brandao,4,172.02
+BA,irara,2,171.89000000000001
+MG,ladainha,2,171.14
+MG,claraval,1,171.0
+SP,santa barbara d oeste,4,170.92000000000002
+RS,tres arroios,3,170.27
+PI,isaias coelho,1,170.0
+RN,lagoa d'anta,1,170.0
+BA,apuarema,1,169.99
+MG,desembargador otoni,1,169.99
+MG,pequi,1,169.99
+MG,serra bonita,1,169.99
+PE,sao vicente ferrer,1,169.99
+RJ,ibitioca,1,169.99
+RN,ipueira,1,169.99
+CE,deputado irapuan pinheiro,2,169.98000000000002
+RS,miraguai,1,169.97
+BA,sao miguel das matas,1,169.94
+BA,america dourada,1,169.9
+BA,pindobacu,3,169.9
+MG,felicio dos santos,1,169.9
+MG,ipuiuna,1,169.9
+PE,correntes,1,169.9
+RS,herval,1,169.9
+SC,arroio trinta,1,169.9
+GO,carmo do rio verde,2,169.89
+MG,sao roque de minas,2,169.89
+SP,emilianopolis,2,169.85000000000002
+AM,urucurituba,2,169.8
+MG,cachoeira da prata,2,169.8
+MG,azurita,3,169.70000000000002
+MG,sao goncalo do rio das pedras,1,169.0
+BA,itaparica,1,168.49
+SP,sao joao de iracema,3,168.38
+BA,brotas de macaubas,1,168.0
+MT,nova olimpia,2,168.0
+PR,alto alegre,2,167.99
+PR,abatia,3,167.89
+RS,david canabarro,2,167.88000000000002
+BA,teolandia,4,167.8
+MT,cotriguacu,2,167.66
+BA,aramari,2,167.4
+ES,piacu,1,166.99
+MA,parnarama,1,166.99
+RJ,purilandia,1,166.99
+RJ,sao joao do paraiso,1,166.99
+MG,luz,2,166.9
+PR,ventania,3,166.76999999999998
+SP,porangaba,2,166.39
+SP,terra roxa,2,165.9
+BA,sao domingos,3,165.31
+MG,acaiaca,2,164.9
+PE,cha grande,1,164.89
+GO,alvorada do norte,3,164.88
+MG,ataleia,2,164.8
+BA,ibiassuce,2,164.5
+PR,lindoeste,2,164.3
+CE,saboeiro,1,163.99
+RS,agua santa,2,163.9
+PR,sao joao do triunfo,2,163.82
+GO,matrincha,2,163.29
+SP,euclides da cunha paulista,2,163.25
+SP,poloni,3,163.12
+SC,jaguaruna,2,162.9
+TO,alianca do tocantins,2,162.79
+RS,macambara,2,162.74
+MG,ibertioga,1,162.5
+MG,nazareno,2,161.8
+PI,luzilandia,3,161.8
+PE,panelas,2,161.79000000000002
+MG,rio preto,4,161.68
+AL,lagoa da canoa,1,160.99
+BA,ichu,2,160.98000000000002
+PR,jaboti,2,160.7
+ES,santo antonio do canaa,1,160.0
+PE,santa filomena,1,160.0
+PR,santa amelia,1,160.0
+CE,itapage,1,159.99
+GO,sao joao da parauna,1,159.99
+PB,pedras de fogo,2,159.99
+PI,baixa grande do ribeiro,1,159.99
+RN,jose da penha,1,159.99
+SC,romelandia,1,159.99
+SE,itaporanga d'ajuda,1,159.99
+ES,pancas,1,159.94
+AL,monteiropolis,1,159.9
+GO,mimoso de goias,1,159.9
+MG,santa fe de minas,1,159.9
+PB,areial,1,159.9
+PB,triunfo,1,159.9
+PR,marilandia do sul,1,159.9
+PR,rio verde,1,159.9
+RN,governador dix-sept rosado,1,159.9
+RN,alexandria,2,159.8
+BA,muritiba,1,159.49
+GO,jesupolis,2,159.33
+MG,santo antonio dos campos,1,159.0
+RS,capivari do sul,1,159.0
+GO,cavalcante,2,158.99
+PR,roncador,2,158.98000000000002
+PR,espigao alto do iguacu,2,158.9
+SP,motuca,2,158.9
+SP,marinopolis,2,158.88
+PA,vigia,2,158.8
+GO,sao patricio,1,158.7
+PR,pranchita,1,158.67
+BA,abaira,2,157.99
+SP,sao sebastiao da serra,1,157.9
+RS,jaguari,3,157.89
+RS,fazenda vilanova,2,157.8
+SE,itabaianinha,2,157.8
+RS,capao da porteira,2,157.0
+BA,nova canaa,2,156.9
+GO,aragarcas,3,156.88000000000002
+RN,guamare,2,156.8
+SP,nova campina,2,156.5
+RS,lagoao,1,156.45
+PI,campo grande do piaui,1,155.99
+RS,bossoroca,1,155.99
+AL,barra de sao miguel,2,155.98000000000002
+RS,sao vendelino,2,155.98000000000002
+CE,massape,2,155.9
+RS,campina das missoes,2,155.8
+PR,salgado filho,3,155.70000000000002
+PI,conceicao do caninde,1,155.44
+PA,novo repartimento,2,155.0
+SC,picarras,1,155.0
+PR,mariopolis,1,154.99
+BA,itabatan,2,154.98000000000002
+PR,sapopema,2,154.98000000000002
+BA,iramaia,2,154.9
+SP,aguas de santa barbara,3,154.9
+MA,mirinzal,3,154.87
+MG,sao joao do manhuacu,2,154.8
+MG,porto firme,2,153.60999999999999
+GO,nova crixas,1,153.4
+BA,maragogipe,2,152.8
+MG,capim branco,2,152.78
+PI,sao lourenco do piaui,1,152.49
+CE,groairas,1,152.15
+PI,novo oriente do piaui,2,152.01
+GO,agua fria de goias,1,152.0
+MA,buriti,1,151.79
+PR,eneas marques,4,151.68
+CE,chaval,1,150.0
+MA,jatoba,1,149.99
+MG,urucuia,1,149.99
+PB,aroeiras,1,149.99
+PI,pio ix,1,149.99
+SP,tecainda,1,149.99
+BA,jaua,1,149.9
+BA,presidente janio quadros,1,149.9
+CE,guassusse,1,149.9
+GO,cocalzinho de goias,1,149.9
+MG,guiricema,1,149.9
+MG,mendonca,1,149.9
+MG,rio espera,1,149.9
+PB,remigio,1,149.9
+PB,santa cecilia,1,149.9
+PI,alegrete do piaui,1,149.9
+PI,sao jose do piaui,1,149.9
+RN,sao jose do serido,1,149.9
+RN,sitio novo,1,149.9
+RO,cabixi,1,149.9
+RS,ivora,1,149.9
+MG,perpetuo socorro,2,149.89000000000001
+PR,luiziana,2,149.85
+CE,pacoti,2,149.8
+MT,nova canaa do norte,3,149.78
+SC,belmonte,1,149.7
+BA,heliopolis,1,149.0
+MG,dom joaquim,1,149.0
+MG,piracema,1,149.0
+MG,ribeiro junqueira,1,149.0
+MG,simao pereira,1,149.0
+MG,urucania,1,149.0
+MT,santo antonio do leste,1,149.0
+PR,quatro pontes,1,149.0
+RJ,bom jesus do querendo,1,149.0
+RS,ibarama,1,149.0
+SC,sao domingos,2,148.99
+GO,cachoeira dourada,2,148.9
+PA,mae do rio,2,148.89
+RN,ielmo marinho,2,148.70000000000002
+MG,sao jose do divino,1,148.0
+SC,witmarsum,3,147.79
+AL,taquarana,1,146.99
+MG,paiva,2,146.2
+SP,caiua,2,146.0
+MG,ritapolis,3,145.69
+RS,esmeralda,1,145.0
+BA,candeal,1,144.99
+RS,vespasiano correa,1,144.99
+PE,macaparana,2,144.88
+GO,aruana,2,144.8
+RS,putinga,2,144.8
+CE,carire,3,144.79
+RN,patu,3,144.49
+BA,ubata,1,144.0
+BA,barra,2,143.9
+GO,mara rosa,2,143.9
+MG,turvolandia,2,143.9
+BA,nova fatima,1,143.8
+PR,ourizona,1,143.8
+RS,santa barbara do sul,2,143.8
+SP,santa maria da serra,2,143.64000000000001
+PE,capoeiras,1,143.0
+SP,lucianopolis,2,142.9
+SP,itirapina,2,142.89999999999998
+RS,victor graeff,2,142.8
+PR,chopinzinho,4,142.38000000000002
+CE,parambu,4,141.86
+RS,vila langaro,3,140.64
+RJ,visconde de maua,3,140.59
+MT,salto do ceu,2,140.39000000000001
+CE,varzea alegre,2,140.29
+BA,jussari,2,139.99
+PB,alagoa grande,1,139.99
+SC,paial,1,139.99
+BA,cravolandia,1,139.9
+MG,brejo bonito,1,139.9
+MG,central de santa helena,1,139.9
+PI,ilha grande,1,139.9
+RS,alto alegre,1,139.9
+RS,sao joao da urtiga,1,139.9
+BA,tabocas do brejo velho,3,139.88
+MG,sao geraldo da piedade,1,139.8
+PR,sao clemente,1,139.8
+RJ,tres irmaos,1,139.8
+BA,abrantes,1,139.0
+MG,angustura,1,139.0
+MG,prudente de morais,2,139.0
+PB,caldas brandao,1,139.0
+PR,adhemar de barros,1,139.0
+PR,jardim olinda,1,139.0
+BA,dario meira,2,138.99
+GO,simolandia,2,138.99
+BA,oliveira dos brejinhos,2,138.9
+MG,machacalis,2,138.89
+PR,itaguaje,2,138.8
+MA,satubinha,2,138.79
+MG,senador firmino,2,138.57
+PR,clevelandia,3,138.5
+MA,pastos bons,2,137.9
+PR,iguatu,1,137.9
+BA,itapicuru,2,137.32999999999998
+MT,gaucha do norte,2,136.48000000000002
+MG,pirajuba,1,135.9
+PB,cubati,2,135.89000000000001
+MS,bataipora,1,135.3
+TO,centenario,1,134.99
+PE,quixada,1,134.9
+PR,ibema,1,134.9
+SP,estrela d oeste,1,134.9
+MG,matutina,2,134.89000000000001
+BA,pindai,2,134.8
+MG,carrancas,3,134.79
+GO,apore,1,134.64
+ES,jacigua,2,134.49
+SP,lupercio,3,133.79
+GO,urutai,3,133.48
+MT,itiquira,1,133.0
+CE,madalena,1,132.9
+PI,agua branca,2,132.9
+MG,silvianopolis,3,132.5
+SC,caibi,3,132.05
+SP,nossa senhora do remedio,2,131.9
+ES,iuna,2,131.0
+BA,correntina,2,130.99
+RS,seberi,2,130.39000000000001
+SC,ipira,2,130.20000000000002
+PB,inga,1,130.0
+SC,lajeado grande,1,130.0
+AL,luziapolis,1,129.99
+GO,sao luiz do norte,1,129.99
+MG,ibiracatu,1,129.99
+PA,floresta do araguaia,1,129.99
+PE,agua preta,1,129.99
+PR,cruzeiro do iguacu,1,129.99
+PR,maua da serra,2,129.99
+RN,carnauba dos dantas,1,129.99
+RS,chiapetta,1,129.99
+MG,orizania,1,129.95
+MG,grupiara,1,129.94
+BA,itagimirim,1,129.9
+CE,flores,1,129.9
+MG,itatiaiucu,2,129.9
+MT,porto estrela,1,129.9
+PA,murucupi,1,129.9
+PB,araruna,1,129.9
+PB,riacho de santo antonio,1,129.9
+PR,amapora,2,129.9
+RN,riacho da cruz,1,129.9
+CE,araripe,1,129.6
+PB,nova floresta,1,129.6
+TO,araguacu,1,129.5
+BA,mundo novo,1,129.0
+MG,comercinho,1,129.0
+MG,corrego fundo,1,129.0
+MG,paula candido,1,129.0
+PR,boa esperanca,1,129.0
+SP,alfredo marcondes,1,129.0
+SP,jeriquara,1,129.0
+TO,carmolandia,1,129.0
+PR,grandes rios,2,128.99
+MT,castanheira,3,128.98000000000002
+MG,santa cruz do prata,2,128.9
+ES,brejetuba,1,128.89
+MT,poxoreu,2,128.57
+MA,sao domingos do maranhao,2,127.88999999999999
+GO,corumba de goias,2,126.99
+PR,farol,1,126.99
+SC,angelina,1,126.99
+BA,itagiba,2,126.89000000000001
+PE,jatauba,2,126.89000000000001
+RS,barao de cotegipe,2,126.88999999999999
+SP,jaborandi,3,126.29
+MG,piau,2,125.88999999999999
+SC,abdon batista,1,125.4
+BA,sao desiderio,1,125.0
+MT,tapurah,1,125.0
+RS,charrua,1,125.0
+RS,mariano moro,1,125.0
+SP,natividade da serra,1,125.0
+MG,inhauma,2,124.97999999999999
+BA,brejoes,1,124.9
+MG,carlos chagas,2,124.80000000000001
+PR,imbau,2,124.2
+MG,coracao de jesus,3,123.9
+CE,barreira,1,123.89
+MT,juscimeira,2,123.80000000000001
+BA,ibirapua,1,122.99
+GO,aurilandia,1,122.99
+PR,santana,1,122.99
+RN,felipe guerra,1,122.99
+RS,maquine,1,122.99
+RS,sao nicolau,1,122.99
+PE,caetes,1,122.9
+RS,protasio alves,2,122.9
+BA,mascote,2,122.4
+PR,doutor ulysses,1,122.0
+SC,coronel martins,2,121.30000000000001
+TO,divinopolis do tocantins,1,120.99
+GO,araguapaz,2,120.9
+RO,mirante da serra,1,120.9
+SP,sao francisco,2,120.87
+BA,biritinga,1,120.0
+MA,miranda do norte,1,120.0
+MG,morro do ferro,1,120.0
+MG,passa tempo,1,120.0
+MS,tacuru,1,120.0
+PB,pitanga de estrada,1,120.0
+RN,severiano melo,1,120.0
+SC,nossa senhora de caravaggio,1,120.0
+TO,lajeado,1,120.0
+MG,sao joao das missoes,2,119.99
+PI,santa cruz do piaui,1,119.99
+RS,erebango,1,119.99
+RS,nova araca,1,119.99
+BA,wagner,1,119.9
+CE,mucambo,1,119.9
+ES,vila nelita,2,119.9
+GO,ipiranga de goias,1,119.9
+MG,bela vista de minas,1,119.9
+MG,cachoeira dourada,1,119.9
+MG,sardoa,1,119.9
+MG,serranopolis de minas,1,119.9
+SP,bora,1,119.9
+RO,presidente medici,2,119.89000000000001
+MG,aracitaba,2,119.80000000000001
+PB,areia,2,119.80000000000001
+MG,antunes,1,119.8
+RJ,sacra familia do tingua,1,119.8
+RS,silveira martins,1,119.8
+SC,morro grande,1,119.8
+SC,jose boiteux,1,119.69999999999999
+MG,ferros,2,119.6
+PB,bonito de santa fe,1,119.6
+PA,mojui dos campos,2,119.59
+BA,central,1,119.5
+BA,maiquinique,1,119.4
+BA,saude,2,119.4
+MG,andrelandia,3,119.35999999999999
+MG,senador modestino goncalves,2,119.32
+MA,araguana,1,119.0
+MG,campo alegre de minas,1,119.0
+PR,sede alvorada,1,119.0
+RS,andre da rocha,1,119.0
+SP,meridiano,1,119.0
+PR,quinta do sol,3,118.99000000000001
+PR,sao jose da boa vista,1,118.99
+SC,sao cristovao do sul,1,118.99
+BA,ibitiara,1,118.9
+RS,alpestre,1,118.9
+SC,treviso,1,118.9
+RO,guajara-mirim,3,118.89
+MG,dionisio,2,118.80000000000001
+BA,barro preto,1,118.8
+PR,jardim alegre,2,118.38000000000001
+SC,cerro negro,1,118.0
+RO,cerejeiras,1,117.99
+RN,marcelino vieira,1,117.7
+MG,durande,2,117.49000000000001
+MG,sao geraldo do baguari,1,117.3
+PR,iretama,1,117.3
+PR,rancho alegre d'oeste,1,117.3
+PR,sao pedro do iguacu,1,117.3
+SP,venda branca,1,117.3
+MG,salto da divisa,2,116.98
+MG,senhora de oliveira,2,116.9
+MS,anastacio,2,116.9
+MG,chale,2,116.4
+MG,careacu,2,116.13
+CE,quixelo,2,115.99
+RS,coxilha,2,115.9
+TO,duere,1,115.9
+SP,jaci,2,115.89
+MG,presidente kubitschek,2,115.42999999999999
+PI,lagoinha do piaui,1,115.0
+PI,luis correia,1,115.0
+TO,aparecida do rio negro,1,115.0
+PR,cantagalo,2,114.99
+PE,sao domingos,1,114.94
+MG,cruzeiro da fortaleza,2,114.9
+PI,bocaina,1,114.9
+TO,pugmil,1,114.9
+GO,domiciano ribeiro,2,114.89
+PB,conceicao,2,114.49
+SC,luiz alves,2,114.0
+MG,jacinto,2,113.99
+MA,chapadinha,3,113.88
+RN,lagoa nova,2,113.80000000000001
+MA,sao joao batista,1,113.0
+MS,pedro gomes,1,113.0
+PB,alagoa nova,1,113.0
+PR,nova santa barbara,1,113.0
+GO,aragoiania,1,112.9
+MG,estrela do indaia,2,112.80000000000001
+SP,presidente alves,2,112.61
+SP,neves paulista,3,112.57999999999998
+PR,turvo,2,112.1
+RS,cotipora,1,112.0
+SP,mariapolis,2,111.9
+BA,itagi,2,111.89000000000001
+RN,extremoz,2,111.78999999999999
+PR,manfrinopolis,1,111.0
+RS,lindolfo collor,1,110.9
+PR,ipiranga,3,110.89000000000001
+BA,wenceslau guimaraes,1,110.0
+CE,independencia,1,110.0
+PB,lagoa,1,110.0
+PI,caldeirao grande do piaui,1,110.0
+MG,umburatiba,1,109.99
+AL,sao jose da tapera,1,109.9
+CE,missi,1,109.9
+PB,arara,1,109.9
+RN,jandaira,1,109.9
+RS,caseiros,1,109.9
+RS,ipiranga do sul,1,109.9
+SP,nova canaa paulista,2,109.89000000000001
+RS,sao francisco de assis,2,109.89
+CE,ocara,2,109.88999999999999
+CE,aiuaba,1,109.7
+RS,herveiras,1,109.0
+GO,arenopolis,1,108.9
+MG,japaraiba,1,108.9
+MG,francisco dumont,2,108.89
+TO,parana,2,108.88
+SP,tapirai,2,108.65
+MG,itabirinha,1,108.0
+SP,ajapi,1,108.0
+PB,picui,2,107.99
+BA,canarana,1,107.9
+RS,capitao,1,107.8
+SP,igaracu do tiete,4,107.69
+MG,liberdade,3,107.22999999999999
+SP,mombuca,3,107.13999999999999
+TO,augustinopolis,1,107.0
+PA,santa maria do para,2,106.99
+MG,agua comprida,2,106.9
+SC,peritiba,2,106.9
+SP,anhembi,1,106.9
+MG,varjao de minas,2,105.8
+PI,itaueira,2,105.28
+MA,presidente medici,1,105.0
+MG,quatituba,1,105.0
+PE,pombos,1,105.0
+TO,colmeia,2,105.0
+AL,dois riachos,1,104.99
+RJ,conrado,1,104.9
+SP,rinopolis,2,104.89
+MG,santo hipolito,1,104.4
+ES,divino de sao lourenco,1,103.97
+MG,crisolita,2,103.9
+PR,tamarana,2,103.9
+SC,lindoia do sul,1,103.9
+PR,california,2,103.8
+MG,pocoes de paineiras,1,102.89000000000001
+PI,pimenteiras,2,102.5
+MG,planura,2,102.16
+ES,governador lindenberg,2,101.97
+SP,guzolandia,1,101.62
+ES,braco do rio,2,101.49
+SC,sao bonifacio,1,101.0
+MS,aquidauana,3,100.8
+BA,itubera,3,100.73
+CE,oros,2,100.65
+BA,dom basilio,3,100.27999999999999
+RS,fortaleza dos valos,1,100.0
+SP,rubineia,1,100.0
+MG,inconfidentes,2,99.99000000000001
+BA,banzae,1,99.99
+BA,barrocas,1,99.99
+BA,campo alegre de lourdes,1,99.99
+MA,brejo,1,99.99
+MG,bonito de minas,1,99.99
+MG,brasopolis,1,99.99
+MG,claro dos pocoes,1,99.99
+MG,silvano,1,99.99
+PE,nazare da mata,1,99.99
+RJ,mussurepe,1,99.99
+RN,tibau do sul,1,99.99
+RS,santa maria do herval,1,99.99
+SC,fragosos,1,99.99
+SE,japaratuba,1,99.99
+SP,santa clara d'oeste,1,99.99
+AL,cajueiro,1,99.9
+BA,umburanas,1,99.9
+CE,caridade,1,99.9
+MG,coronel pacheco,1,99.9
+MG,felisburgo,1,99.9
+MG,olhos d'agua,1,99.9
+MG,sao vitor,1,99.9
+MT,nova ubirata,1,99.9
+PA,nova timboteua,1,99.9
+PE,orobo,1,99.9
+PR,douradina,1,99.9
+RS,sao pedro do butia,1,99.9
+SC,frei rogerio,1,99.9
+SP,novais,1,99.9
+RN,rodolfo fernandes,2,99.89
+SC,zortea,2,99.80000000000001
+SP,getulina,2,99.80000000000001
+MG,alexandrita,1,99.8
+RN,vila flor,1,99.73
+AL,pilar,3,99.7
+TO,pindorama do tocantins,2,99.66
+BA,anguera,1,99.0
+BA,conceicao do almeida,1,99.0
+CE,palhano,1,99.0
+DF,sobradinho,1,99.0
+MA,formosa da serra negra,1,99.0
+RS,barra do rio azul,1,99.0
+SP,paulistania,1,99.0
+PB,varzea,1,98.99
+MG,varzelandia,2,98.89
+MT,sao felix do araguaia,1,98.8
+BA,gentio do ouro,1,98.7
+RS,sao pedro do sul,1,98.7
+RS,barracao,2,98.49
+BA,governador mangabeira,1,98.0
+CE,jaguaribara,1,98.0
+MA,lago verde,1,98.0
+MG,vermelho,1,98.0
+PA,monte alegre,1,98.0
+GO,barro alto,1,97.9
+RJ,sao jose do ribeirao,1,97.9
+SP,aramina,1,97.9
+BA,sitio do quinto,2,97.89
+MT,santo antonio do leverger,1,97.0
+RS,eugenio de castro,1,97.0
+TO,ananas,1,96.8
+MG,ingai,1,96.0
+MG,sao bras do suacui,2,95.99000000000001
+MA,benedito leite,1,95.9
+RS,aguas claras,1,95.8
+GO,planaltina de goias,2,95.6
+CE,meruoca,2,95.0
+MA,sao benedito do rio preto,1,95.0
+MT,ipiranga do norte,1,95.0
+PE,ferreiros,1,95.0
+GO,goiandira,1,94.9
+SP,gaviao peixoto,2,94.89
+MG,patrocinio do muriae,2,94.8
+MS,caracol,1,94.0
+GO,portelandia,2,93.99000000000001
+MA,boa vista do gurupi,2,93.89
+PR,entre rios do oeste,3,93.89
+PR,sao carlos do ivai,1,93.0
+SP,coronel macedo,2,92.9
+MG,vila pereira,1,92.8
+RS,aratiba,1,92.5
+AC,epitaciolandia,1,92.34
+BA,barro alto,2,91.99
+SP,monte castelo,1,91.5
+BA,planalto,1,91.0
+RS,quevedos,2,90.9
+MA,senador la rocque,1,90.0
+PB,manaira,1,90.0
+PR,novo itacolomi,1,90.0
+GO,britania,1,89.99
+MA,cajapio,1,89.99
+MG,palmopolis,1,89.99
+MG,vitorinos,1,89.99
+MT,conquista d'oeste,1,89.99
+PB,brejo dos santos,1,89.99
+PR,marilena,1,89.99
+PR,paranapoema,1,89.99
+SP,pontes gestal,1,89.99
+SP,tapinas,1,89.99
+TO,peixe,1,89.99
+AL,coite do noia,1,89.9
+BA,retirolandia,1,89.9
+ES,atilio vivacqua,1,89.9
+ES,santa leopoldina,1,89.9
+ES,vargem grande do soturno,1,89.9
+GO,jaupaci,1,89.9
+MA,santa rita,1,89.9
+MG,braunas,1,89.9
+MG,estrela do sul,1,89.9
+MG,ilicinea,1,89.9
+MG,lamim,1,89.9
+MS,bandeirantes,1,89.9
+MS,coronel sapucaia,1,89.9
+PE,machados,1,89.9
+PR,bom sucesso,1,89.9
+PR,contenda,1,89.9
+PR,guapirama,1,89.9
+PR,rancho alegre,1,89.9
+PR,sao jorge d'oeste,1,89.9
+PR,sao jorge do patrocinio,2,89.9
+RJ,penedo,1,89.9
+RN,coronel joao pessoa,1,89.9
+RO,cujubim,1,89.9
+RR,bonfim,1,89.9
+RS,pedras altas,1,89.9
+SE,itabi,1,89.9
+SP,redencao da serra,1,89.9
+SP,riversul,1,89.9
+SP,macaubal,1,89.8
+SP,mogi-mirim,2,89.8
+MG,capela nova,1,89.77
+MG,fonseca,1,89.65
+AL,atalaia,1,89.58
+SC,aguas mornas,1,89.15
+MG,arapua,1,89.0
+MG,taparuba,1,89.0
+PB,lucena,1,89.0
+PB,sao francisco,1,89.0
+PR,coronel domingos soares,1,89.0
+RS,general camara,1,89.0
+RS,vanini,1,89.0
+SE,aquidaba,1,89.0
+MG,antonio pereira,2,88.99000000000001
+MA,alto alegre do maranhao,1,88.9
+SP,sao pedro do turvo,2,88.9
+DF,guara,2,88.78999999999999
+MG,goiana,3,88.7
+PE,xexeu,1,87.5
+SE,carmopolis,2,87.31
+MG,uniao de minas,3,87.08999999999999
+RS,coqueiro baixo,2,86.99
+PR,pato bragado,2,86.69999999999999
+BA,varzea nova,1,86.0
+PB,sao mamede,1,86.0
+MA,moncao,1,85.99
+AP,vitoria do jari,1,85.95
+ES,novo brasil,1,85.9
+MG,bom jesus da penha,2,85.89
+PR,vila nova,2,85.47
+SP,piquerobi,1,85.0
+BA,cotegipe,1,84.99
+MG,entre folhas,1,84.99
+MG,major porto,1,84.99
+PB,montadas,1,84.99
+PE,santo antonio das queimadas,1,84.99
+PI,lagoa do piaui,1,84.99
+PR,nova esperanca do sudoeste,1,84.99
+RN,janduis,1,84.99
+RS,vila nova do sul,1,84.99
+BA,santa brigida,1,84.9
+PB,serra branca,1,84.9
+PR,perola independente,1,84.9
+GO,itaguaru,2,84.89
+TO,esperantina,1,84.44
+MG,guarda-mor,2,83.9
+MT,rio branco,3,83.89
+RS,senador salgado filho,1,83.8
+GO,turvania,2,83.7
+GO,ouro verde de goias,1,82.9
+GO,itaguacu,2,82.89
+RS,tres forquilhas,1,82.8
+GO,jussara,3,82.78999999999999
+MG,riachinho,2,82.34
+SP,santa salete,1,81.99
+SP,candido rodrigues,4,81.78999999999999
+RS,sinimbu,2,81.78
+CE,assare,1,81.0
+TO,barrolandia,2,80.99
+BA,piata,2,80.97999999999999
+MG,bias fortes,2,80.9
+MG,ouro verde de minas,2,80.78999999999999
+MA,sao joao do paraiso,1,80.04
+PB,assuncao,1,80.0
+PR,perobal,1,80.0
+SE,monte alegre de sergipe,1,80.0
+MG,ewbank da camara,1,79.99
+PE,cha de alegria,1,79.99
+RN,frutuoso gomes,1,79.99
+RS,barao do triunfo,1,79.99
+SC,coronel freitas,1,79.99
+SE,nossa senhora de lourdes,1,79.99
+SP,iaras,1,79.99
+MG,materlandia,2,79.98
+RS,monte belo do sul,1,79.98
+AL,novo lino,1,79.9
+BA,andarai,1,79.9
+BA,filadelfia,1,79.9
+ES,paraju,1,79.9
+ES,ponto belo,1,79.9
+MA,santa luzia do parua,1,79.9
+MA,vargem grande,1,79.9
+MG,campo azul,1,79.9
+MG,olaria,1,79.9
+PR,querencia do norte,1,79.9
+RS,dezesseis de novembro,1,79.9
+RS,rio dos indios,1,79.9
+SC,paraiso,1,79.9
+SP,ubirajara,1,79.9
+RS,santana da boa vista,2,79.89
+BA,elisio medrado,2,79.82
+CE,banabuiu,1,79.0
+GO,divinopolis de goias,1,79.0
+GO,teresina de goias,1,79.0
+PE,sao joaquim do monte,1,79.0
+RJ,santa rita da floresta,1,79.0
+RS,ipiranga,1,79.0
+SP,nantes,1,79.0
+SP,rincao,1,79.0
+TO,praia norte,1,79.0
+MG,sao francisco de paula,2,78.89
+SP,vargem,2,78.8
+PE,aracoiaba,2,78.67
+PA,aurora do para,1,78.0
+PI,inhuma,1,78.0
+SC,monte castelo,1,78.0
+TO,almas,1,78.0
+MG,santo antonio do aventureiro,1,77.99
+RS,sao jose do inhacora,1,77.99
+MT,figueiropolis d'oeste,2,77.98
+MG,sapucaia,1,77.9
+SE,cristinapolis,1,77.9
+BA,paripiranga,2,77.71000000000001
+MG,alagoa,1,77.68
+MG,juvenilia,2,77.47999999999999
+SP,suzanapolis,1,76.9
+RS,augusto pestana,2,76.88
+CE,antonina do norte,1,76.8
+MG,bras pires,2,76.8
+MS,deodapolis,2,76.8
+SE,campo do brito,1,76.8
+MG,brasilandia de minas,1,76.25
+BA,aracatu,1,75.99
+AL,ibateguara,2,75.9
+PR,pirapo,1,75.27
+MG,felixlandia,1,75.0
+MS,jaraguari,2,75.0
+PB,jerico,1,75.0
+SP,guatapara,1,75.0
+SP,nova guataporanga,1,75.0
+MG,dom cavati,1,74.99
+MG,vargem alegre,1,74.99
+AC,porto acre,1,74.9
+MG,frei gaspar,1,74.9
+MG,nacip raydan,1,74.9
+PI,pedro ii,1,74.9
+RS,lagoa dos tres cantos,1,74.9
+SC,novo horizonte,1,74.9
+SP,cassia dos coqueiros,1,74.9
+SP,espigao,2,74.89
+BA,adustina,1,74.8
+PR,alto alegre do iguacu,2,74.69999999999999
+PR,adrianopolis,1,73.9
+RS,santo antonio do palma,2,73.89
+MA,joselandia,1,73.35
+MG,monte formoso,2,72.99
+MG,pedra do indaia,1,72.99
+CE,itarema,1,72.9
+PR,mato rico,1,72.9
+RO,cacaulandia,1,72.9
+PI,avelino lopes,2,72.89
+BA,arraial d ajuda,1,72.62
+SP,serra azul,1,72.5
+BA,salobro,1,72.2
+MA,matoes,1,72.0
+BA,piripa,2,71.99000000000001
+SP,termas de ibira,1,71.9
+RS,taquarucu do sul,1,70.0
+SC,bom retiro,1,70.0
+MG,ravena,1,69.99
+MS,anaurilandia,1,69.99
+MT,itanhanga,1,69.99
+PB,juripiranga,1,69.99
+SP,cipo-guacu,1,69.99
+SP,planalto,1,69.99
+BA,boquira,1,69.9
+ES,laranja da terra,1,69.9
+MG,glaura,1,69.9
+MG,itutinga,1,69.9
+MG,moeda,1,69.9
+MG,morro do pilar,1,69.9
+MG,sao francisco do gloria,1,69.9
+PR,florida,1,69.9
+PR,formosa do oeste,1,69.9
+PR,vila reis,1,69.9
+RJ,macuco,1,69.9
+RO,ministro andreazza,1,69.9
+RS,nova padua,1,69.9
+RS,piratini,1,69.9
+SP,onda verde,1,69.81
+MG,cascalho rico,1,69.0
+MS,anhandui,1,69.0
+PA,igarape-acu,1,69.0
+PI,lagoa de sao francisco,1,68.99
+RS,guarani das missoes,2,68.66
+PR,ilha dos valadares,1,67.99
+RJ,valao do barro,1,67.1
+PR,conselheiro mairinck,1,67.0
+SP,buritizal,2,66.99
+MG,rio doce,1,66.0
+RN,angicos,1,65.99
+MG,bertopolis,1,65.9
+PR,santo inacio,1,65.9
+MG,capitao eneas,1,65.6
+MA,goncalves dias,1,65.0
+PR,serra dos dourados,1,65.0
+SE,ribeiropolis,1,65.0
+SP,paranapua,2,64.99000000000001
+PE,alianca,1,64.99
+BA,teodoro sampaio,1,64.9
+PE,itaquitinga,2,64.89
+AL,matriz de camaragibe,1,64.0
+RS,sao jorge,1,63.99
+RJ,passa tres,2,63.85
+AL,agua branca,1,63.8
+BA,anage,1,63.8
+PR,guairaca,1,63.8
+BA,cristopolis,2,63.41
+RS,garruchos,1,62.9
+MS,terenos,1,62.89
+RN,pedro velho,1,61.99
+RS,tapera,1,61.8
+BA,ibipeba,1,61.7
+BA,muquem do sao francisco,2,61.32
+SP,pontalinda,2,60.8
+SP,taiacu,1,60.5
+MG,pavao,1,60.0
+SP,guarapua,1,60.0
+BA,jandaira,1,59.99
+MG,camacho,1,59.99
+PA,morada nova,1,59.99
+RS,novo machado,1,59.99
+ES,praia grande,1,59.9
+MG,lagoa dos patos,1,59.9
+MG,mesquita,1,59.9
+MG,padre paraiso,1,59.9
+MG,pinhotiba,1,59.9
+MG,santa rita do itueto,1,59.9
+MG,sao domingos,1,59.9
+MG,sao domingos das dores,1,59.9
+MS,brasilandia,1,59.9
+PA,mocajuba,1,59.9
+PR,sao miguel do cambui,1,59.9
+RN,messias targino,1,59.9
+RS,cerrito,1,59.9
+RS,rainha do mar,1,59.9
+SP,oleo,1,59.9
+SP,palmares paulista,1,59.9
+SP,pedranopolis,1,59.9
+SP,sarutaia,1,59.9
+TO,buriti do tocantins,1,59.9
+TO,fatima,1,59.9
+RS,porto lucena,1,59.89
+MG,sao mateus de minas,1,59.88
+SP,salmourao,2,59.879999999999995
+MG,campo florido,1,59.8
+AC,brasileia,1,59.699999999999996
+RS,jacuizinho,1,59.54
+SC,galvao,1,59.5
+MT,novo mundo,1,59.15
+BA,lamarao,1,59.0
+CE,lages,1,59.0
+MG,queixada,1,59.0
+SC,rio rufino,1,59.0
+SP,jamaica,1,59.0
+BA,cairu,1,58.99
+CE,croata,1,58.99
+CE,uruburetama,1,58.99
+GO,hidrolandia,1,58.99
+MG,paineiras,1,58.99
+PB,pilar,1,58.99
+PR,nova america da colina,1,58.99
+SP,anhumas,1,58.99
+PR,palmeirinha,2,58.919999999999995
+BA,castro alves,2,58.9
+PR,porto amazonas,2,58.79
+PR,matelandia,2,57.980000000000004
+AM,itacoatiara,1,57.98
+MS,sonora,2,57.98
+BA,caem,1,57.9
+PR,barra do jacare,1,57.9
+RJ,bacaxa,1,57.9
+MG,rubelita,1,57.89
+BA,condeuba,1,56.99
+BA,varzea do poco,1,56.99
+PR,alto paraiso,1,56.99
+PR,santa cecilia do pavao,1,56.99
+RS,itaara,1,56.99
+SP,iacri,2,56.98
+PR,inaja,2,56.9
+ES,sao joao do sobrado,1,55.92
+BA,dom macedo costa,1,55.9
+BA,itamira,2,55.9
+MG,berilo,1,55.9
+MG,jaguaracu,1,55.9
+PR,campo do tenente,1,55.9
+TO,arapoema,1,55.9
+SP,itaoca,1,55.8
+CE,taperuaba,1,55.49
+SP,balbinos,1,55.32
+BA,salinas da margarida,1,55.0
+MG,tocos do moji,1,55.0
+MS,porto murtinho,1,55.0
+RS,novo cabrais,1,55.0
+BA,amargosa,1,54.99
+MG,canaa,1,54.99
+PR,alto sao joao,1,54.99
+SP,pereiras,1,54.99
+CE,itapiuna,2,54.980000000000004
+BA,carnaiba do sertao,1,54.98
+PB,prata,1,54.9
+PB,santo andre,1,54.9
+RS,pouso novo,1,54.9
+RS,sete de setembro,1,54.9
+SC,guaraciaba,1,54.9
+PR,nossa senhora das gracas,2,54.8
+BA,sento se,1,53.99
+MG,monsenhor paulo,1,53.99
+MG,cajuri,1,53.9
+MS,angelica,1,53.9
+PR,santana do itarare,1,53.9
+GO,brazabrantes,2,53.5
+SC,presidente nereu,1,52.99
+RS,cerro grande,1,52.9
+RS,gramado xavier,1,52.9
+RS,nova boa vista,1,52.9
+BA,ibirataia,2,52.8
+MG,sao thome das letras,2,52.8
+MG,sao benedito,1,52.64
+SP,piacatu,1,51.19
+GO,nova america,1,51.0
+ES,pacotuba,1,50.9
+RN,vicosa,1,50.9
+PB,pedra lavrada,1,50.0
+RS,padre gonzales,1,50.0
+BA,cocos,1,49.99
+GO,mossamedes,1,49.99
+GO,nova roma,1,49.99
+MG,pratapolis,1,49.99
+MG,serra do salitre,1,49.99
+SP,bandeirantes d'oeste,1,49.99
+MG,amparo da serra,1,49.95
+AL,maribondo,1,49.9
+AL,murici,1,49.9
+BA,chorrocho,1,49.9
+DF,ceilandia,1,49.9
+ES,quilometro 14 do mutum,1,49.9
+MA,santa quiteria do maranhao,1,49.9
+MG,caparao,1,49.9
+MG,miradouro,1,49.9
+MG,patis,1,49.9
+MG,santana de pirapama,1,49.9
+PA,juruti,1,49.9
+PR,guaraquecaba,1,49.9
+PR,santa margarida,1,49.9
+RJ,pureza,1,49.9
+RN,pedra preta,1,49.9
+RS,almirante tamandare do sul,1,49.9
+RS,selbach,1,49.9
+SC,agrolandia,1,49.9
+SC,calmon,1,49.9
+SC,rio dos cedros,1,49.9
+SC,santa terezinha,1,49.9
+SP,palmeira d oeste,1,49.9
+PR,bocaiuva do sul,2,49.89
+SP,corumbatai,2,49.59
+PR,doce grande,1,49.49
+RS,jacutinga,1,49.39
+MT,sao jose do xingu,1,49.3
+BA,mansidao,1,49.0
+ES,araguaia,1,49.0
+MA,bela vista do maranhao,1,49.0
+PA,jacareacanga,1,49.0
+PE,tamandare,1,49.0
+PR,foz do jordao,1,49.0
+PR,vitorino,1,49.0
+SC,iomere,1,49.0
+SP,elisiario,1,49.0
+SP,tuiuti,1,49.0
+PA,pau d'arco,1,48.9
+PR,santa lucia,1,48.9
+RN,bodo,1,48.9
+MG,itaguara,2,48.89
+RS,machadinho,1,48.0
+SE,indiaroba,1,48.0
+MS,ribas do rio pardo,1,47.9
+SP,populina,1,47.6
+RS,tiradentes do sul,1,46.86
+CE,amontada,1,45.9
+GO,crominia,1,45.9
+MA,humberto de campos,1,45.9
+MS,gloria de dourados,1,45.8
+BA,dias d avila,1,45.0
+BA,ibiajara,1,45.0
+BA,ribeira do amparo,1,45.0
+PR,sao sebastiao da amoreira,1,45.0
+RN,antonio martins,1,45.0
+SP,queiroz,1,45.0
+CE,tabuleiro do norte,1,44.99
+PB,pedra branca,1,44.99
+PR,fenix,1,44.99
+BA,apora,1,44.9
+RS,pontao,1,44.9
+BA,baixa grande,1,44.0
+MG,ubai,1,43.5
+PR,candoi,1,43.0
+SP,agisse,1,43.0
+AL,traipu,1,42.99
+BA,guaratinga,2,42.99
+MG,cedro do abaete,1,42.99
+RO,castanheiras,1,42.9
+BA,aribice,1,42.0
+RN,agua nova,1,42.0
+MT,nobres,1,41.99
+AL,passo de camaragibe,1,41.98
+SP,florinia,1,41.5
+MG,ponto dos volantes,2,41.4
+RS,mampituba,1,40.95
+MA,maranhaozinho,1,40.9
+PR,juranda,2,40.9
+BA,capela do alto alegre,1,39.99
+BA,igapora,1,39.99
+MG,conceicao da ibitipoca,1,39.99
+PE,sao benedito do sul,1,39.99
+PE,siriji,1,39.99
+PE,terezinha,1,39.99
+RN,vera cruz,1,39.99
+SC,ponte alta do norte,1,39.99
+SE,riachuelo,1,39.97
+AL,girau do ponciano,1,39.9
+BA,itaju do colonia,1,39.9
+BA,varzedo,1,39.9
+MG,desterro de entre rios,1,39.9
+MG,natercia,1,39.9
+PE,cupira,1,39.9
+RO,mutum parana,1,39.9
+RS,alegria,1,39.9
+RS,itatiba do sul,1,39.9
+PB,mae d'agua,1,39.89
+PR,campo magro,1,39.8
+GO,formoso,1,39.0
+MG,coimbra,1,38.9
+MG,acucena,1,38.0
+MG,santa maria do salto,1,38.0
+BA,belmonte,1,37.99
+MA,passagem franca,1,37.98
+MG,joaima,1,37.9
+RS,unistalda,1,37.9
+CE,pindoretama,1,37.55
+BA,jussiape,1,37.0
+PE,nossa senhora do o,1,37.0
+PI,alvorada do gurgueia,1,37.0
+BA,santana do sobrado,1,36.9
+MS,inocencia,1,36.9
+MS,sanga puita,1,36.9
+CE,pedra branca,2,36.89
+CE,lagoa do mato,1,35.99
+MG,divino das laranjeiras,1,35.9
+MG,virginia,1,35.9
+PR,boa esperanca do iguacu,1,35.9
+RN,florania,1,35.5
+CE,capistrano,1,35.0
+MG,miravania,1,35.0
+PB,sao bentinho,1,35.0
+MA,peri mirim,1,34.99
+MS,paraiso das aguas,1,34.99
+BA,antonio goncalves,1,34.9
+PB,teixeira,1,34.9
+PR,sao jorge do oeste,1,34.9
+SP,gabriel monteiro,1,34.9
+MG,martinesia,1,34.89
+SP,parisi,1,34.49
+SC,arvoredo,1,34.3
+RJ,jaguarembe,1,33.99
+MG,vermelho novo,1,33.87
+RS,vitoria das missoes,1,33.8
+GO,damianopolis,2,33.64
+RS,guabiju,1,33.6
+CE,itaicaba,1,32.99
+MS,prudencio thomaz,1,32.99
+RS,colinas,1,32.99
+GO,morro agudo de goias,1,32.9
+PA,santo antonio do taua,1,32.9
+RJ,bemposta,1,32.0
+RJ,jamapara,1,32.0
+RS,picada cafe,1,32.0
+BA,cabaceiras do paraguacu,1,31.9
+MA,sao francisco do brejao,1,31.9
+MG,morro vermelho,1,31.9
+PA,ourem,1,31.9
+PR,alexandra,1,31.9
+RS,barao,1,31.9
+SC,santa cruz do timbo,1,30.99
+RN,lagoa salgada,1,30.24
+SC,dona emma,1,30.21
+AP,porto grande,1,29.99
+BA,gongogi,1,29.99
+BA,igrapiuna,1,29.99
+CE,coreau,1,29.99
+GO,buriti alegre,1,29.99
+MA,arame,1,29.99
+MG,centralina,1,29.99
+MG,santa rita de jacutinga,1,29.99
+MG,senhora dos remedios,1,29.99
+MS,guia lopes da laguna,1,29.99
+MT,vila bela da santissima trindade,1,29.99
+PI,angical do piaui,1,29.99
+RS,segredo,1,29.939999999999998
+AL,sao bras,1,29.9
+MG,antonio carlos,1,29.9
+MG,pescador,1,29.9
+MT,ribeirao cascalheira,1,29.9
+PR,sulina,1,29.9
+RS,marques de souza,1,29.9
+TO,nova olinda,1,29.9
+PE,jurema,1,29.5
+RS,monte bonito,1,29.5
+BA,pirai do norte,1,29.49
+PR,jussara,1,29.49
+PI,caxingo,1,29.0
+PR,rosario do ivai,1,29.0
+SP,boraceia,1,29.0
+SP,fernao,1,29.0
+TO,combinado,1,29.0
+CE,ibicuitinga,1,28.99
+MG,indianopolis,1,28.99
+PR,vitoria,1,28.99
+RS,paraiso do sul,1,28.99
+MG,silveira carvalho,1,28.9
+RJ,corrego do ouro,1,28.9
+BA,acajutiba,1,28.89
+RJ,barao de juparana,1,28.49
+MA,rosario,1,28.12
+SP,turmalina,1,28.0
+ES,sao joao de petropolis,1,27.99
+GO,novo planalto,1,27.99
+PA,igarape-miri,1,27.99
+PR,laranjal,1,27.99
+RN,sao tome,1,27.99
+RS,boa vista do sul,1,27.99
+BA,sao felix,1,27.9
+PR,icaraima,1,27.9
+PR,corumbatai do sul,1,27.49
+ES,ibiracu,1,27.3
+GO,turvelandia,1,27.3
+PA,ulianopolis,1,27.3
+RN,sao joao do sabugi,1,26.9
+MA,bom jardim,1,25.9
+MS,eldorado,1,25.9
+RS,coqueiros do sul,1,25.73
+MG,corrego danta,1,25.4
+ES,angelo frechiani,1,25.32
+MG,guinda,1,25.0
+MG,santana do capivari,1,25.0
+MT,nova guarita,1,25.0
+GO,flores de goias,1,24.99
+MA,sitio novo,1,24.99
+PA,tome-acu,1,24.99
+PI,sebastiao leal,1,24.99
+SC,leoberto leal,1,24.99
+SC,uniao do oeste,1,24.99
+MG,delfim moreira,1,24.9
+MG,desterro do melo,1,24.9
+MG,sobralia,1,24.9
+PI,rio grande do piaui,1,24.9
+BA,satiro dias,1,24.5
+GO,mutunopolis,1,24.41
+PE,vertentes,1,23.99
+SE,malhador,1,23.99
+RN,jardim de piranhas,1,23.9
+SP,nova independencia,1,23.9
+TO,novo jardim,1,23.9
+AL,santa luzia do norte,1,23.8
+RJ,sao sebastiao de campos,1,23.8
+BA,ipecaeta,1,23.4
+MG,pedra menina,1,23.4
+BA,monte santo,1,23.21
+GO,jandaia,1,23.2
+RJ,cambiasca,1,22.99
+RS,serio,1,22.9
+SP,nova luzitania,1,22.9
+RS,pareci novo,1,22.0
+RS,vista alegre,1,22.0
+RS,vale do sol,1,21.99
+AL,vicosa,1,21.9
+PI,francisco santos,1,20.9
+RS,sertao santana,1,20.9
+SE,sao miguel do aleixo,1,20.0
+TO,pium,1,20.0
+BA,caturama,1,19.99
+GO,jardim abc de goias,1,19.99
+MG,cuite velho,1,19.99
+PR,barracao,1,19.99
+RN,monte alegre,1,19.99
+BA,joao dourado,1,19.9
+BA,nova redencao,1,19.9
+MG,minduri,1,19.9
+PR,tupassi,1,19.9
+RN,sao rafael,1,19.9
+RS,faxinalzinho,1,19.9
+RS,pinhal da serra,1,19.9
+SC,presidente castello branco,1,19.9
+SE,santo amaro das brotas,1,19.9
+SP,aparecida d'oeste,1,19.9
+RN,santa maria,1,19.83
+SC,caxambu do sul,1,19.5
+PR,balsa nova,1,19.45
+CE,pires ferreira,1,18.95
+CE,vicosa do ceara,1,18.95
+PR,leopolis,1,18.9
+RS,uniao da serra,1,18.5
+GO,montividiu do norte,1,17.99
+MG,uruana de minas,1,17.9
+SC,macieira,1,17.46
+MG,crucilandia,1,17.0
+RS,agudo,1,17.0
+RS,presidente lucena,1,16.99
+GO,trombas,1,16.97
+DF,santa maria,1,16.9
+PI,simplicio mendes,1,16.6
+RS,travesseiro,1,16.6
+CE,porteiras,1,16.55
+MG,sao bento abade,1,16.0
+MA,amapa do maranhao,1,15.9
+PI,demerval lobao,1,15.0
+CE,missao velha,1,14.99
+CE,mauriti,1,14.9
+GO,cabeceiras,1,14.9
+PR,ouro verde do oeste,1,14.9
+RJ,boa ventura,1,14.9
+RS,estrela velha,1,14.9
+SP,ibitiuva,1,14.9
+RJ,duas barras,1,14.89
+MG,estevao de araujo,1,14.2
+MA,vitoria do mearim,1,14.0
+PR,reserva do iguacu,1,14.0
+BA,brejolandia,1,13.98
+BA,jacuipe,1,13.98
+PA,tracuateua,1,13.98
+PI,nova santa rita,1,13.98
+PE,altinho,1,13.9
+MG,ponto do marambaia,1,13.7
+BA,canapolis,1,13.65
+PI,marcos parente,1,13.65
+MG,tuparece,1,13.5
+GO,cezarina,1,13.49
+RS,liberato salzano,1,12.99
+RS,vicente dutra,1,12.99
+PI,joaquim pires,1,12.97
+ES,aguia branca,1,12.9
+PR,mandirituba,1,12.67
+PI,varzea grande,1,12.5
+MG,nova resende,1,10.99
+MG,estiva,1,10.9
+PR,planaltina do parana,1,10.75
+GO,bom jardim de goias,1,10.0
+PA,medicilandia,1,8.99
+PR,tamboara,1,8.99
+BA,erico cardoso,1,8.09
+RJ,santa maria,1,8.0
+MG,jenipapo de minas,1,7.48
+MG,santo antonio do rio abaixo,1,6.0
+PA,senador jose porfirio,1,6.0
+PR,sabaudia,1,5.9
+RS,polo petroquimico de triunfo,1,5.6

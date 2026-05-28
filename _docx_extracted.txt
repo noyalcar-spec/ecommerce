@@ -1,0 +1,194 @@
+ Project 3: E-Commerce Sales Forecasting & Intelligent Reporting
+📌 Project Objective
+Build an end-to-end analytics system that:
+Processes raw e-commerce data into a clean analytical model 
+Forecasts future sales using time-series techniques 
+Visualizes trends and performance in Power BI 
+Automatically generates business reports using GenAI 
+
+🧩 Project Flow (Architecture)
+Raw Dataset (Olist / E-commerce) 
+SQL Data Modeling (Analytical Layer) 
+Python Forecasting Models 
+Power BI Dashboard 
+GenAI Report Generator (Streamlit) 
+
+📂 Dataset Requirements
+Recommended:
+Brazilian E-Commerce Dataset (Olist) 
+Key Tables:
+Orders 
+Order Items 
+Customers 
+Products 
+Payments 
+Sellers 
+
+🗄️ Phase 1: SQL Data Modeling (VERY IMPORTANT)
+Objective:
+Convert raw tables into a clean analytical dataset
+Tasks:
+Join multiple tables 
+Handle missing values 
+Create calculated columns 
+Required Output Table:
+Sales Fact Table
+Columns:
+Order ID 
+Order Date 
+Customer Location 
+Product Category 
+Price 
+Quantity 
+Total Revenue 
+Payment Type 
+Delivery Time 
+
+Required SQL Queries:
+Students must build:
+Daily sales 
+Monthly revenue 
+Revenue by category 
+Revenue by region 
+Average order value 
+Top-selling products 
+Customer repeat rate 
+👉 Minimum: 12 SQL queries
+
+📊 Phase 2: Data Analysis (Python)
+Tasks:
+Load SQL data into Python 
+Convert date columns properly 
+Aggregate data by: 
+Day 
+Week 
+Month 
+EDA:
+Sales trend over time 
+Seasonality patterns 
+Category performance 
+Region-based sales 
+
+📈 Phase 3: Time-Series Forecasting
+1. Classical Models (Mandatory)
+ARIMA
+Understand trend + seasonality 
+Forecast next 30–90 days 
+Prophet (Recommended)
+Easy and powerful for beginners 
+
+2. Deep Learning (Optional/Advanced)
+LSTM Model
+Use only if trainees are comfortable 
+Keep simple (no complex tuning) 
+
+Important Concepts to Cover:
+Stationarity 
+Train-test split (time-based) 
+Rolling forecast 
+
+Evaluation Metrics:
+MAE (Mean Absolute Error) 
+RMSE 
+MAPE ⭐ (important for business) 
+
+📊 Phase 4: Power BI Dashboard
+Dashboard Pages:
+1. Executive Overview
+Total revenue 
+Total orders 
+Average order value 
+Growth % 
+
+2. Sales Trends
+Daily/Monthly trends 
+Forecast vs actual 
+
+3. Product Insights
+Top categories 
+Low-performing products 
+
+4. Regional Analysis
+Sales by state/city 
+High-growth regions 
+
+Must-have Features:
+Slicers: 
+Region 
+Category 
+Date range 
+Drill-down charts 
+KPI cards 
+
+🤖 Phase 5: GenAI Intelligent Reporting
+Objective:
+Automatically generate business reports like:
+👉 “Weekly Sales Summary”
+
+Example Output:
+Total sales increased by 12% this week 
+Electronics category performed best 
+Drop observed in North region 
+High spike on weekends 
+
+Implementation:
+Backend:
+Python + LLM API (OpenAI or similar) 
+Input:
+Aggregated sales data 
+Output:
+Text summary report 
+
+Features:
+Auto-generate weekly report 
+Highlight anomalies 
+Trend explanation 
+
+⭐ Suggested Enhancements (VERY IMPORTANT)
+1. Anomaly Detection (Add this!)
+Detect:
+Sudden spike/drop in sales 
+Simple approach:
+Z-score 
+Rolling average deviation 
+
+2. Business Recommendation Layer
+Instead of only reporting, ask students to include:
+“What should the business do?” 
+Example:
+Increase stock for high-demand categories 
+Improve delivery time in low-performing regions 
+
+3. Forecast Comparison
+Students should compare:
+ARIMA vs Prophet vs LSTM 
+👉 Which performs better and why?
+
+4. Data Pipeline Thinking
+Add concept:
+“If new data comes daily, how will system update?” 
+
+5. Scenario-Based Insights
+Example:
+Festival sales spike 
+Weekend vs weekday behavior 
+
+🖥️ Frontend (Important Clarification)
+👉 Use Streamlit
+Features:
+Select date range 
+Show forecast graph 
+Generate AI report button 
+
+📦 Final Deliverables
+Students must submit:
+GitHub Repository 
+SQL Scripts 
+Python Forecasting Code 
+Power BI Dashboard (.pbix) 
+Streamlit App (GenAI Reporting) 
+Documentation: 
+Architecture 
+Model explanation 
+Insights 
+Demo Video (optional but recommended)

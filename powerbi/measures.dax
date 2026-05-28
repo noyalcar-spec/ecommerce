@@ -1,0 +1,49 @@
+// Power BI DAX measures — paste into sales_fact or a dedicated Measures table
+
+Total Revenue = SUM(sales_fact[total_revenue])
+
+Total Orders = DISTINCTCOUNT(sales_fact[order_id])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+Total Freight = SUM(sales_fact[freight_value])
+
+Line Items = COUNTROWS(sales_fact)
+
+Avg Delivery Days = AVERAGE(sales_fact[delivery_time_days])
+
+// Time intelligence (requires date table linked to sales_fact[order_date])
+Revenue YoY % =
+VAR CurrentRevenue = [Total Revenue]
+VAR PriorRevenue = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+RETURN DIVIDE(CurrentRevenue - PriorRevenue, PriorRevenue)
+
+Revenue MoM % =
+VAR CurrentMonth = [Total Revenue]
+VAR PriorMonth = CALCULATE([Total Revenue], DATEADD('Date'[Date], -1, MONTH))
+RETURN DIVIDE(CurrentMonth - PriorMonth, PriorMonth)
+
+// Monthly summary table measures (if using monthly_summary.csv only)
+Monthly Revenue = SUM(monthly_summary[revenue])
+
+Monthly Orders = SUM(monthly_summary[order_count])
+
+Monthly AOV = AVERAGE(monthly_summary[avg_order_value])
+
+Latest MoM Growth % =
+VAR LastMonth = MAX(monthly_summary[month_start])
+RETURN
+    CALCULATE(
+        MAX(monthly_summary[mom_growth_pct]),
+        monthly_summary[month_start] = LastMonth
+    )
+
+// Forecast accuracy (forecast_test_comparison table)
+Test MAPE Baseline =
+VAR A = SUM(forecast_test_comparison[actual])
+VAR Errors = SUMX(
+    forecast_test_comparison,
+    ABS(forecast_test_comparison[actual] - forecast_test_comparison[baseline])
+        / forecast_test_comparison[actual]
+)
+RETURN IF(A = 0, BLANK(), Errors / COUNTROWS(forecast_test_comparison) * 100)
